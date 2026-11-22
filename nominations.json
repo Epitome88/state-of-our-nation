@@ -1,0 +1,243 @@
+{
+ "asof": "2026-11-19",
+ "source": "https://www.judiciary.senate.gov/nominations/judicial",
+ "note": "The Senate is in its lame-duck session. Nominations still pending when this Senate ends are returned to the President under Senate Rule XXXI and must be sent again to the new Senate, which meets January 3, 2027. Judiciary Committee votes on the two Oklahoma nominees were postponed again on November 17.",
+ "nominees": [
+  {
+   "name": "Daniel Desmond Domenico",
+   "court": "U.S. Circuit Judge, Tenth Circuit",
+   "office": "ca-tenth",
+   "received": "2026-05-12",
+   "stage": "confirmed",
+   "stageDate": "2026-11-16",
+   "calendar": null,
+   "vote": "51-46",
+   "rv": "263"
+  },
+  {
+   "name": "Anna St. John",
+   "court": "U.S. Circuit Judge, Fifth Circuit",
+   "office": "ca-fifth",
+   "received": "2026-07-14",
+   "stage": "confirmed",
+   "stageDate": "2026-11-17",
+   "calendar": null,
+   "vote": "52-46",
+   "rv": "265"
+  },
+  {
+   "name": "Gregory Carl Cook",
+   "court": "U.S. District Judge, Northern District of Alabama",
+   "office": "dc-northerndistrictofalabama",
+   "received": "2026-07-14",
+   "stage": "confirmed",
+   "stageDate": "2026-11-12",
+   "calendar": null,
+   "vote": "49-27",
+   "rv": "260"
+  },
+  {
+   "name": "Lee Philip Rudofsky",
+   "court": "U.S. Circuit Judge, Eighth Circuit",
+   "office": "ca-eighth",
+   "received": "2026-09-14",
+   "stage": "withdrawn",
+   "stageDate": "2026-11-10",
+   "calendar": null
+  },
+  {
+   "name": "Jesus A. Osete",
+   "court": "U.S. District Judge, Western District of Missouri",
+   "office": "dc-westerndistrictofmissouri",
+   "received": "2026-09-14",
+   "stage": "floor",
+   "stageDate": "2026-11-17",
+   "calendar": "979"
+  },
+  {
+   "name": "Robert E. Long, Jr.",
+   "court": "U.S. District Judge, Middle District of Florida",
+   "office": "dc-middledistrictofflorida",
+   "received": "2026-09-14",
+   "stage": "floor",
+   "stageDate": "2026-11-17",
+   "calendar": "977"
+  },
+  {
+   "name": "Peter M. Mansfield",
+   "court": "U.S. District Judge, Eastern District of Louisiana",
+   "office": "dc-easterndistrictoflouisiana",
+   "received": "2026-09-14",
+   "stage": "floor",
+   "stageDate": "2026-11-17",
+   "calendar": "978"
+  },
+  {
+   "name": "Trevor Scott Pemberton",
+   "court": "U.S. District Judge, Northern District of Oklahoma",
+   "office": "dc-northerndistrictofoklahoma",
+   "received": "2026-09-14",
+   "stage": "hearing",
+   "stageDate": "2026-09-16",
+   "calendar": null
+  },
+  {
+   "name": "Daniel Lewis Ballou",
+   "court": "U.S. District Judge, Eastern District of Kentucky",
+   "office": "dc-easterndistrictofkentucky",
+   "received": "2026-09-14",
+   "stage": "cloture",
+   "stageDate": "2026-11-11",
+   "calendar": null
+  },
+  {
+   "name": "Kyle Frederick Reardon",
+   "court": "U.S. District Judge, District of Alaska",
+   "office": "dc-districtofalaska",
+   "received": "2026-09-14",
+   "stage": "cloture",
+   "stageDate": "2026-11-11",
+   "calendar": null
+  },
+  {
+   "name": "Courtney Leigh Coker",
+   "court": "U.S. District Judge, Northern District of Texas",
+   "office": "dc-northerndistrictoftexas",
+   "received": "2026-09-14",
+   "stage": "cloture",
+   "stageDate": "2026-11-11",
+   "calendar": null
+  },
+  {
+   "name": "Richard Wesley Bennett",
+   "court": "U.S. District Judge, Southern District of Texas",
+   "office": "dc-southerndistrictoftexas",
+   "received": "2026-09-14",
+   "stage": "cloture",
+   "stageDate": "2026-11-11",
+   "calendar": null
+  },
+  {
+   "name": "Zachary Paul West",
+   "court": "U.S. District Judge, Eastern District of Oklahoma",
+   "office": "dc-easterndistrictofoklahoma",
+   "received": "2026-09-14",
+   "stage": "hearing",
+   "stageDate": "2026-09-16",
+   "calendar": null
+  },
+  {
+   "name": "Samuel D. Adkisson",
+   "court": "U.S. District Judge, Eastern District of Tennessee",
+   "office": "dc-easterndistrictoftennessee",
+   "received": "2026-09-14",
+   "stage": "hearing",
+   "stageDate": "2026-11-10",
+   "calendar": null
+  },
+  {
+   "name": "Bradford J. Kelley",
+   "court": "U.S. District Judge, Eastern District of Louisiana",
+   "office": "dc-easterndistrictoflouisiana",
+   "received": "2026-09-14",
+   "stage": "hearing",
+   "stageDate": "2026-11-10",
+   "calendar": null
+  },
+  {
+   "name": "Philip Axt",
+   "court": "U.S. District Judge, District of North Dakota",
+   "office": "dc-districtofnorthdakota",
+   "received": "2026-09-14",
+   "stage": "hearing",
+   "stageDate": "2026-11-10",
+   "calendar": null
+  },
+  {
+   "name": "Gregory Todd Butler",
+   "court": "U.S. Circuit Judge, Fifth Circuit",
+   "office": "ca-fifth",
+   "received": "2026-11-09",
+   "stage": "hearing",
+   "stageDate": "2026-11-10",
+   "calendar": null
+  },
+  {
+   "name": "James Cody Hiland",
+   "court": "U.S. Circuit Judge, Eighth Circuit",
+   "office": "ca-eighth",
+   "received": "2026-11-10",
+   "stage": "referred",
+   "stageDate": "2026-11-10",
+   "calendar": null
+  },
+  {
+   "name": "Philip Lawrence Aubart",
+   "court": "U.S. District Judge, Middle District of North Carolina",
+   "office": "dc-middledistrictofnorthcarolina",
+   "received": "2026-11-09",
+   "stage": "referred",
+   "stageDate": "2026-11-09",
+   "calendar": null
+  },
+  {
+   "name": "Brian S. Meyers",
+   "court": "U.S. District Judge, Eastern District of North Carolina",
+   "office": "dc-easterndistrictofnorthcarolina",
+   "received": "2026-11-09",
+   "stage": "referred",
+   "stageDate": "2026-11-09",
+   "calendar": null
+  },
+  {
+   "name": "Joseph Patrick Falvey",
+   "court": "U.S. District Judge, Northern District of Indiana",
+   "office": "dc-northerndistrictofindiana",
+   "received": "2026-11-09",
+   "stage": "referred",
+   "stageDate": "2026-11-09",
+   "calendar": null
+  },
+  {
+   "name": "Eric James Hamilton",
+   "court": "U.S. District Judge, District of Nebraska",
+   "office": "dc-districtofnebraska",
+   "received": "2026-11-09",
+   "stage": "referred",
+   "stageDate": "2026-11-09",
+   "calendar": null
+  },
+  {
+   "name": "James P. Sullivan",
+   "court": "U.S. District Judge, Western District of Texas",
+   "office": "dc-westerndistrictoftexas",
+   "received": "2026-11-16",
+   "stage": "referred",
+   "stageDate": "2026-11-16",
+   "calendar": null
+  },
+  {
+   "name": "William Grayson Lambert",
+   "court": "U.S. District Judge, District of South Carolina",
+   "office": "dc-districtofsouthcarolina",
+   "received": "2026-11-16",
+   "stage": "referred",
+   "stageDate": "2026-11-16",
+   "calendar": null
+  },
+  {
+   "name": "T. Elliot Gaiser",
+   "court": "U.S. District Judge, Northern District of Texas",
+   "office": "dc-northerndistrictoftexas",
+   "received": "2026-11-16",
+   "stage": "referred",
+   "stageDate": "2026-11-16",
+   "calendar": null
+  }
+ ],
+ "notesrc": [
+  "Bloomberg Law, Nov. 17, 2026: committee again postponed the Oklahoma nominees",
+  "https://news.bloomberglaw.com/us-law-week/republican-tensions-again-delay-judicial-nominees-in-senate"
+ ],
+ "source2": "https://www.judiciary.senate.gov/nominations/confirmed?PageNum_rs=1"
+}

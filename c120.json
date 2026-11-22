@@ -1,0 +1,500 @@
+{
+ "asof": "2026-11-19",
+ "sworn": "2027-01-03",
+ "house_ready": false,
+ "note": "Senate winners are AP projections until each state certifies. The House list will be added from the House Clerk's official list of members-elect.",
+ "roles": [
+  {
+   "id": "M001212",
+   "chamber": "Senate",
+   "state": "AL",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "AL"
+  },
+  {
+   "id": "P000619",
+   "chamber": "Senate",
+   "state": "AK",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "AK"
+  },
+  {
+   "id": "C001095",
+   "chamber": "Senate",
+   "state": "AR",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "AR"
+  },
+  {
+   "id": "H000273",
+   "chamber": "Senate",
+   "state": "CO",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "CO"
+  },
+  {
+   "id": "C001088",
+   "chamber": "Senate",
+   "state": "DE",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "DE"
+  },
+  {
+   "id": "O000174",
+   "chamber": "Senate",
+   "state": "GA",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "GA"
+  },
+  {
+   "id": "R000584",
+   "chamber": "Senate",
+   "state": "ID",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "ID"
+  },
+  {
+   "id": "x-120-julianastratton",
+   "chamber": "Senate",
+   "state": "IL",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "IL"
+  },
+  {
+   "id": "x-120-joshturek",
+   "chamber": "Senate",
+   "state": "IA",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "IA"
+  },
+  {
+   "id": "x-120-adamhamilton",
+   "chamber": "Senate",
+   "state": "KS",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "KS"
+  },
+  {
+   "id": "B001282",
+   "chamber": "Senate",
+   "state": "KY",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "KY"
+  },
+  {
+   "id": "L000595",
+   "chamber": "Senate",
+   "state": "LA",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "LA"
+  },
+  {
+   "id": "x-120-troyjackson",
+   "chamber": "Senate",
+   "state": "ME",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "ME"
+  },
+  {
+   "id": "M000133",
+   "chamber": "Senate",
+   "state": "MA",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "MA"
+  },
+  {
+   "id": "x-120-abdulelsayed",
+   "chamber": "Senate",
+   "state": "MI",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "MI"
+  },
+  {
+   "id": "x-120-peggyflanagan",
+   "chamber": "Senate",
+   "state": "MN",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "MN"
+  },
+  {
+   "id": "x-120-scottcolom",
+   "chamber": "Senate",
+   "state": "MS",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "MS"
+  },
+  {
+   "id": "x-120-kurtalme",
+   "chamber": "Senate",
+   "state": "MT",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "MT"
+  },
+  {
+   "id": "R000618",
+   "chamber": "Senate",
+   "state": "NE",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "NE"
+  },
+  {
+   "id": "P000614",
+   "chamber": "Senate",
+   "state": "NH",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "NH"
+  },
+  {
+   "id": "B001288",
+   "chamber": "Senate",
+   "state": "NJ",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "NJ"
+  },
+  {
+   "id": "L000570",
+   "chamber": "Senate",
+   "state": "NM",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "NM"
+  },
+  {
+   "id": "x-120-roycooper",
+   "chamber": "Senate",
+   "state": "NC",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "NC"
+  },
+  {
+   "id": "B000944",
+   "chamber": "Senate",
+   "state": "OH",
+   "party": "Democrat",
+   "start": "2026-12-15",
+   "end": "2029-01-03",
+   "note": "Won the November 3, 2026 special election for the rest of JD Vance's term. Ohio certifies the result by December 4; the date shown is the latest expected swearing-in and will be corrected to the actual date.",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "OH"
+  },
+  {
+   "id": "H001082",
+   "chamber": "Senate",
+   "state": "OK",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "OK"
+  },
+  {
+   "id": "M001176",
+   "chamber": "Senate",
+   "state": "OR",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "OR"
+  },
+  {
+   "id": "R000122",
+   "chamber": "Senate",
+   "state": "RI",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "RI"
+  },
+  {
+   "id": "x-120-annieandrews",
+   "chamber": "Senate",
+   "state": "SC",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "SC"
+  },
+  {
+   "id": "R000605",
+   "chamber": "Senate",
+   "state": "SD",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "SD"
+  },
+  {
+   "id": "H000601",
+   "chamber": "Senate",
+   "state": "TN",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "TN"
+  },
+  {
+   "id": "x-120-jamestalarico",
+   "chamber": "Senate",
+   "state": "TX",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "TX"
+  },
+  {
+   "id": "W000805",
+   "chamber": "Senate",
+   "state": "VA",
+   "party": "Democrat",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "VA"
+  },
+  {
+   "id": "C001047",
+   "chamber": "Senate",
+   "state": "WV",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "WV"
+  },
+  {
+   "id": "H001096",
+   "chamber": "Senate",
+   "state": "WY",
+   "party": "Republican",
+   "start": "2027-01-03",
+   "end": "2033-01-03",
+   "kind": "congress",
+   "office": "U.S. Senator",
+   "where": "WY"
+  }
+ ],
+ "people": [
+  {
+   "id": "x-120-julianastratton",
+   "name": "Juliana Stratton",
+   "sort": "Stratton, Juliana",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-joshturek",
+   "name": "Josh Turek",
+   "sort": "Turek, Josh",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-adamhamilton",
+   "name": "Adam Hamilton",
+   "sort": "Hamilton, Adam",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-troyjackson",
+   "name": "Troy Jackson",
+   "sort": "Jackson, Troy",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-abdulelsayed",
+   "name": "Abdul El-Sayed",
+   "sort": "El-Sayed, Abdul",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-peggyflanagan",
+   "name": "Peggy Flanagan",
+   "sort": "Flanagan, Peggy",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-scottcolom",
+   "name": "Scott Colom",
+   "sort": "Colom, Scott",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-kurtalme",
+   "name": "Kurt Alme",
+   "sort": "Alme, Kurt",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-roycooper",
+   "name": "Roy Cooper",
+   "sort": "Cooper, Roy",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-annieandrews",
+   "name": "Annie Andrews",
+   "sort": "Andrews, Annie",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  },
+  {
+   "id": "x-120-jamestalarico",
+   "name": "James Talarico",
+   "sort": "Talarico, James",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
+  }
+ ],
+ "edits": [
+  {
+   "id": "M001244",
+   "state": "FL",
+   "match_end": null,
+   "end": "2029-01-03",
+   "note": "Appointed in January 2025; won the November 3, 2026 special election to serve the rest of the term, through January 3, 2029."
+  },
+  {
+   "id": "H001104",
+   "state": "OH",
+   "match_end": null,
+   "end": "2026-12-15",
+   "note": "Appointed in January 2025; lost the November 3, 2026 special election to Sherrod Brown. Leaves when Brown is sworn in (by mid-December 2026)."
+  }
+ ]
+}

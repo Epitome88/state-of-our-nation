@@ -1,0 +1,367 @@
+{
+ "asof": "2026-11-15",
+ "president": {
+  "title": "President",
+  "role": "Commander in Chief of the Army and Navy (Constitution, Article II, Section 2)",
+  "pid": "x-trumpdonald",
+  "name": "Donald J. Trump"
+ },
+ "secdef": {
+  "title": "Secretary of Defense",
+  "role": "Runs the Department of Defense, which since September 2025 also uses the name Department of War. The legal name has not changed.",
+  "pid": "x-petehegseth",
+  "name": "Pete Hegseth"
+ },
+ "secdhs": {
+  "title": "Secretary of Homeland Security",
+  "role": "Oversees the Coast Guard in peacetime",
+  "pid": "M001190",
+  "name": "Markwayne Mullin"
+ },
+ "cjcs": {
+  "title": "Chairman of the Joint Chiefs of Staff",
+  "name": "Gen. Dan Caine, Air Force",
+  "since": "Since April 11, 2025",
+  "src": "https://www.jcs.mil/Leadership/Article-View/Article/1974872/gen-dan-caine/"
+ },
+ "branches": [
+  {
+   "k": "army",
+   "name": "Army",
+   "dept": "Department of the Army, inside the Department of Defense",
+   "founded": "June 14, 1775",
+   "fnote": "The Continental Congress created the Continental Army, now the U.S. Army.",
+   "fsrc": "U.S. Government Manual",
+   "civ": {
+    "title": "Secretary of the Army",
+    "name": "Adam R. Telle (acting)",
+    "note": "Acting since September 2026, after Dan Driscoll; previously Assistant Secretary for Civil Works",
+    "src": "https://www.army.mil/leaders/sa/"
+   },
+   "mil": {
+    "title": "Chief of Staff of the Army",
+    "name": "Gen. Christopher C. LaNeve (acting)",
+    "note": "The job has been vacant since spring 2026. Gen. LaNeve, the Vice Chief of Staff, is acting chief. The Army's chart of top officials (Oct. 31, 2026) lists the chief's job as vacant.",
+    "src": "https://api.army.mil/e2/c/downloads/2026/11/03/89fd4b2b/hqda-principal-officials-as-of-31-october-2026-v4.pdf"
+   }
+  },
+  {
+   "k": "marines",
+   "name": "Marine Corps",
+   "dept": "Department of the Navy, a separate service alongside the Navy",
+   "founded": "November 10, 1775",
+   "fnote": "The Continental Congress voted to raise two battalions of Marines. Congress set up the Marine Corps as a permanent service on July 11, 1798.",
+   "fsrc": "Naval History and Heritage Command; Marine Corps History Division",
+   "civ": {
+    "title": "Secretary of the Navy",
+    "name": "Hung Cao (acting)",
+    "note": "Acting since April 22, 2026, after John Phelan; previously Under Secretary of the Navy",
+    "src": "https://www.history.navy.mil/browse-by-topic/people/sec-nav/hung-cao.html"
+   },
+   "mil": {
+    "title": "Commandant of the Marine Corps",
+    "name": "Gen. Eric M. Smith",
+    "note": "39th Commandant",
+    "src": "https://www.marines.mil/The-Corps/Leaders/"
+   }
+  },
+  {
+   "k": "navy",
+   "name": "Navy",
+   "dept": "Department of the Navy, inside the Department of Defense",
+   "founded": "October 13, 1775",
+   "fnote": "Congress passed the first law creating the Continental Navy.",
+   "fsrc": "U.S. Government Manual",
+   "civ": {
+    "title": "Secretary of the Navy",
+    "name": "Hung Cao (acting)",
+    "note": "Acting since April 22, 2026",
+    "src": "https://www.history.navy.mil/browse-by-topic/people/sec-nav/hung-cao.html"
+   },
+   "mil": {
+    "title": "Chief of Naval Operations",
+    "name": "Adm. Daryl Caudle",
+    "note": "34th CNO, sworn in Aug. 25, 2025",
+    "src": "https://www.navy.mil/Leadership/Flag-Officer-Biographies/Search/Article/2236204/admiral-daryl-caudle/"
+   }
+  },
+  {
+   "k": "airforce",
+   "name": "Air Force",
+   "dept": "Department of the Air Force, inside the Department of Defense",
+   "founded": "September 18, 1947",
+   "fnote": "Created as a separate service by the National Security Act of 1947.",
+   "fsrc": "U.S. Government Manual",
+   "civ": {
+    "title": "Secretary of the Air Force",
+    "name": "Troy E. Meink",
+    "note": "Leads both the Air Force and the Space Force",
+    "src": "https://www.af.mil/News/Article-Display/Article/4497976/daf-leaders-outline-readiness-modernization-priorities-in-fy27-budget-testimony/"
+   },
+   "mil": {
+    "title": "Chief of Staff of the Air Force",
+    "name": "Gen. Kenneth S. Wilsbach",
+    "note": "24th Chief of Staff, sworn in Nov. 3, 2025",
+    "src": "https://www.af.mil/News/Article-Display/Article/4328257/gen-kenneth-wilsbach-sworn-in-as-24th-air-force-chief-of-staff/"
+   }
+  },
+  {
+   "k": "spaceforce",
+   "name": "Space Force",
+   "dept": "Department of the Air Force, a separate service alongside the Air Force",
+   "founded": "December 20, 2019",
+   "fnote": "Created when the President signed the defense bill for 2020, the first new service since 1947.",
+   "fsrc": "spaceforce.mil",
+   "civ": {
+    "title": "Secretary of the Air Force",
+    "name": "Troy E. Meink",
+    "note": "",
+    "src": "https://www.spaceforce.mil/News/Article-Display/Article/4590732/schiess-sworn-in-as-the-space-forces-highest-ranking-uniformed-leader/"
+   },
+   "mil": {
+    "title": "Chief of Space Operations",
+    "name": "Gen. Douglas A. Schiess",
+    "note": "3rd Chief of Space Operations, since Sept. 3, 2026",
+    "src": "https://www.spaceforce.mil/News/Article-Display/Article/4590732/schiess-sworn-in-as-the-space-forces-highest-ranking-uniformed-leader/"
+   }
+  },
+  {
+   "k": "coastguard",
+   "name": "Coast Guard",
+   "dept": "Department of Homeland Security; moves to the Navy in wartime if Congress or the President says so",
+   "founded": "January 28, 1915",
+   "fnote": "Formed in the Treasury Department by merging the Revenue Cutter Service and the Life-Saving Service. By law it is a military service at all times.",
+   "fsrc": "14 U.S.C. 101; National Archives",
+   "civ": {
+    "title": "Secretary of Homeland Security",
+    "name": "Markwayne Mullin",
+    "note": "There is no separate civilian Coast Guard secretary",
+    "pid": "M001190",
+    "src": ""
+   },
+   "mil": {
+    "title": "Commandant of the Coast Guard",
+    "name": "Adm. Kevin E. Lunday",
+    "note": "28th Commandant, since Jan. 15, 2026. Not a member of the Joint Chiefs of Staff",
+    "src": "https://www.uscg.mil/Biographies/Article/3806239/admiral-kevin-e-lunday/"
+   }
+  }
+ ],
+ "jcs": [
+  [
+   "Chairman",
+   "Gen. Dan Caine, Air Force",
+   "https://www.jcs.mil/Leadership/Article-View/Article/1974872/gen-dan-caine/"
+  ],
+  [
+   "Vice Chairman",
+   "Gen. Christopher J. Mahoney, Marine Corps (since Oct. 1, 2025)",
+   "https://www.war.gov/About/Vice-Chairman-of-the-Joint-Chiefs-of-Staff/"
+  ],
+  [
+   "Chief of Staff of the Army",
+   "Vacant; Gen. Christopher C. LaNeve acting",
+   "https://www.army.mil/article/296669/army_leader_day_connects_u_s_army_war_college_students_with_senior_army_leaders"
+  ],
+  [
+   "Chief of Naval Operations",
+   "Adm. Daryl Caudle",
+   "https://www.navy.mil/Leadership/Flag-Officer-Biographies/Search/Article/2236204/admiral-daryl-caudle/"
+  ],
+  [
+   "Chief of Staff of the Air Force",
+   "Gen. Kenneth S. Wilsbach",
+   "https://www.af.mil/News/Article-Display/Article/4328257/gen-kenneth-wilsbach-sworn-in-as-24th-air-force-chief-of-staff/"
+  ],
+  [
+   "Commandant of the Marine Corps",
+   "Gen. Eric M. Smith",
+   "https://www.marines.mil/The-Corps/Leaders/"
+  ],
+  [
+   "Chief of the National Guard Bureau",
+   "Gen. Steven S. Nordhaus, Air Force",
+   "https://www.nationalguard.mil/News/Article-View/Article/4589458/nordhaus-raines-outline-a-national-guard-focused-on-the-future/"
+  ],
+  [
+   "Chief of Space Operations",
+   "Gen. Douglas A. Schiess",
+   "https://www.spaceforce.mil/Biographies/Display/Article/3027628/douglas-a-schiess/"
+  ]
+ ],
+ "cocoms": [
+  [
+   "U.S. Africa Command",
+   "AFRICOM",
+   "Africa"
+  ],
+  [
+   "U.S. Central Command",
+   "CENTCOM",
+   "The Middle East and Central Asia"
+  ],
+  [
+   "U.S. European Command",
+   "EUCOM",
+   "Europe, working with NATO"
+  ],
+  [
+   "U.S. Indo-Pacific Command",
+   "INDOPACOM",
+   "Asia and the Pacific"
+  ],
+  [
+   "U.S. Northern Command",
+   "NORTHCOM",
+   "Defense of the U.S. homeland and North America"
+  ],
+  [
+   "U.S. Southern Command",
+   "SOUTHCOM",
+   "Central and South America and the Caribbean"
+  ],
+  [
+   "U.S. Space Command",
+   "SPACECOM",
+   "Military operations in space"
+  ],
+  [
+   "U.S. Cyber Command",
+   "CYBERCOM",
+   "Military operations in cyberspace"
+  ],
+  [
+   "U.S. Special Operations Command",
+   "SOCOM",
+   "Special operations forces of all services"
+  ],
+  [
+   "U.S. Strategic Command",
+   "STRATCOM",
+   "Nuclear forces and strategic deterrence"
+  ],
+  [
+   "U.S. Transportation Command",
+   "TRANSCOM",
+   "Moving troops and supplies by air, land and sea"
+  ]
+ ],
+ "armyunits": [
+  [
+   "Fire team",
+   "Usually 4 soldiers",
+   "Sergeant"
+  ],
+  [
+   "Squad",
+   "2–3 teams, 8–16 soldiers",
+   "Staff sergeant"
+  ],
+  [
+   "Platoon",
+   "2–4 squads, 16–44 soldiers",
+   "Lieutenant, with a sergeant first class"
+  ],
+  [
+   "Company",
+   "3–5 platoons, 60–200 soldiers",
+   "Captain"
+  ],
+  [
+   "Battalion",
+   "3–5 companies, 300–1,000 soldiers",
+   "Lieutenant colonel"
+  ],
+  [
+   "Brigade",
+   "3 or more battalions, 1,500–3,200 soldiers",
+   "Colonel"
+  ],
+  [
+   "Division",
+   "3 brigades, 10,000–16,000 soldiers",
+   "Major general"
+  ],
+  [
+   "Corps",
+   "2–5 divisions, 20,000–40,000 soldiers",
+   "Lieutenant general"
+  ]
+ ],
+ "laws": [
+  [
+   "Constitution, Article I, Section 8",
+   "Congress raises and pays for armies, keeps a navy, writes the rules for the armed forces and declares war."
+  ],
+  [
+   "Constitution, Article II, Section 2",
+   "The President is Commander in Chief."
+  ],
+  [
+   "National Security Act of 1947",
+   "Created the Air Force as a separate service and the post of Secretary of Defense over all the services."
+  ],
+  [
+   "Goldwater-Nichols Act of 1986 (10 U.S.C. 162)",
+   "Unless the President directs otherwise, the chain of command runs from the President to the Secretary of Defense to the combatant commanders."
+  ],
+  [
+   "10 U.S.C. 151 and 152",
+   "Lists the eight members of the Joint Chiefs of Staff. The Chairman is the top military adviser but may not command the Joint Chiefs or any of the armed forces."
+  ],
+  [
+   "14 U.S.C. 103",
+   "The Coast Guard is part of Homeland Security, but operates as a service in the Navy if Congress says so in a declaration of war or the President directs."
+  ],
+  [
+   "Defense bill for 2020 (signed Dec. 20, 2019)",
+   "Created the Space Force."
+  ]
+ ],
+ "sources": [
+  [
+   "Joint Chiefs of Staff: About",
+   "https://www.jcs.mil/About/"
+  ],
+  [
+   "10 U.S.C. 151 (House Law Revision Counsel)",
+   "https://uscode.house.gov/view.xhtml?req=%28title%3A10+section%3A151+edition%3Aprelim%29"
+  ],
+  [
+   "10 U.S.C. chapter 5 (Chairman may not command)",
+   "https://uscode.house.gov/view.xhtml?path=%2Fprelim%40title10%2FsubtitleA%2Fpart1%2Fchapter5&edition=prelim"
+  ],
+  [
+   "Goldwater-Nichols Act text (history.defense.gov)",
+   "https://history.defense.gov/portals/70/documents/dod_reforms/goldwater-nicholsdodreordact1986.pdf"
+  ],
+  [
+   "14 U.S.C. 101 and 103 (GovInfo)",
+   "https://www.govinfo.gov/content/pkg/USCODE-2024-title14/pdf/USCODE-2024-title14-subtitleI-chap1-sec103.pdf"
+  ],
+  [
+   "Unified combatant commands (war.gov)",
+   "https://www.war.gov/Resources/Military-Departments/Unified-Combatant-Commands/"
+  ],
+  [
+   "Army unit sizes (army.mil)",
+   "https://www.army.mil/ranks/"
+  ],
+  [
+   "Marine Corps birthday (Naval History and Heritage Command)",
+   "https://www.history.navy.mil/news-and-events/news/2023/nhm-103123.html"
+  ],
+  [
+   "Marine Corps origins, 1775 and 1798 (Marine Corps University)",
+   "https://www.usmcu.edu/Outreach/Marine-Corps-University-Press/MCH/Marine-Corps-History-Winter-2025-26/What-Marine-History-Is-For/"
+  ],
+  [
+   "Space Force established (spaceforce.mil)",
+   "https://www.spaceforce.mil/News/Article/2045991/department-of-defense-establishes-us-space-force/"
+  ],
+  [
+   "Autonomous Warfare Command memo (media.defense.gov)",
+   "https://media.defense.gov/2026/Sep/30/2004009304/-1/-1/1/PROJECT-AGINCOURT-PATHWAY-TO-THE-AUTONOMOUS-WARFARE-COMMAND.PDF"
+  ]
+ ]
+}
