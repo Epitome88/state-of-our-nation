@@ -11,7 +11,7 @@ Live app: https://claude.ai/artifact/V89j63EQEbfqM4ugTFjCnk
 - **Laws and Library**: key laws, the Constitution, the Federalist Papers and other founding documents.
 - **Agencies**: all 368 federal agencies, with when each began, who leads it now, and the source for each fact.
 - **Connections and Careers**: political families, who appointed whom, and how leaders moved between jobs.
-- **Armed Forces, Courts, Contracting, Budget, Immigration, Elections, State and local**: plain-language guides to each.
+- **Armed Forces, Courts, Contracting, Budget, Immigration, USPTO (patents, trademarks, copyrights), Elections, State and local**: plain-language guides to each.
 - **References**: every source the app uses, numbered and linked.
 
 ## Sources

@@ -1,1 +1,307 @@
-{"asof":"2026-11-19","sworn":"2027-01-03","note":"These are projected results from news decision desks (the Associated Press), not official. States are still counting and certifying. Each state's certified result and the House Clerk's official list of members-elect will replace them.","senate":{"D":56,"R":44,"unc":0,"before":"53 Republicans, 45 Democrats, 2 independents who vote with Democrats","dnote":"Democrats' 56 includes the two independents who vote with them (Angus King and Bernie Sanders), whose seats were not up this year.","races":[{"st":"Alabama","w":"Barry Moore","p":"R","k":"open","n":""},{"st":"Alaska","w":"Mary Peltola","p":"D","k":"flip","n":"beat Sen. Dan Sullivan (R); AP call Nov. 17. Final count gave her just over 50% of first-choice votes, so no ranked-choice rounds were needed"},{"st":"Arkansas","w":"Tom Cotton","p":"R","k":"re","n":""},{"st":"Colorado","w":"John Hickenlooper","p":"D","k":"re","n":""},{"st":"Delaware","w":"Chris Coons","p":"D","k":"re","n":""},{"st":"Florida (special)","w":"Ashley Moody","p":"R","k":"re","n":""},{"st":"Georgia","w":"Jon Ossoff","p":"D","k":"re","n":""},{"st":"Idaho","w":"Jim Risch","p":"R","k":"re","n":""},{"st":"Illinois","w":"Juliana Stratton","p":"D","k":"open","n":""},{"st":"Iowa","w":"Josh Turek","p":"D","k":"flip","n":"beat Ashley Hinson (R) for an open Republican seat"},{"st":"Kansas","w":"Adam Hamilton","p":"D","k":"flip","n":"beat Sen. Roger Marshall (R)"},{"st":"Kentucky","w":"Andy Barr","p":"R","k":"open","n":""},{"st":"Louisiana","w":"Julia Letlow","p":"R","k":"open","n":""},{"st":"Maine","w":"Troy Jackson","p":"D","k":"flip","n":"beat Sen. Susan Collins (R)"},{"st":"Massachusetts","w":"Ed Markey","p":"D","k":"re","n":""},{"st":"Michigan","w":"Abdul El-Sayed","p":"D","k":"open","n":""},{"st":"Minnesota","w":"Peggy Flanagan","p":"D","k":"open","n":""},{"st":"Mississippi","w":"Scott Colom","p":"D","k":"flip","n":"beat Sen. Cindy Hyde-Smith (R); AP call Nov. 11, Hyde-Smith conceded"},{"st":"Montana","w":"Kurt Alme","p":"R","k":"open","n":""},{"st":"Nebraska","w":"Pete Ricketts","p":"R","k":"re","n":""},{"st":"New Hampshire","w":"Chris Pappas","p":"D","k":"open","n":""},{"st":"New Jersey","w":"Cory Booker","p":"D","k":"re","n":""},{"st":"New Mexico","w":"Ben Ray Luján","p":"D","k":"re","n":""},{"st":"North Carolina","w":"Roy Cooper","p":"D","k":"flip","n":"beat Michael Whatley (R) for an open Republican seat"},{"st":"Ohio (special)","w":"Sherrod Brown","p":"D","k":"flip","n":"beat Sen. Jon Husted (R)"},{"st":"Oklahoma","w":"Kevin Hern","p":"R","k":"open","n":""},{"st":"Oregon","w":"Jeff Merkley","p":"D","k":"re","n":""},{"st":"Rhode Island","w":"Jack Reed","p":"D","k":"re","n":""},{"st":"South Carolina","w":"Annie Andrews","p":"D","k":"flip","n":"beat Sen. Darline Graham (R)"},{"st":"South Dakota","w":"Mike Rounds","p":"R","k":"re","n":""},{"st":"Tennessee","w":"Bill Hagerty","p":"R","k":"re","n":""},{"st":"Texas","w":"James Talarico","p":"D","k":"flip","n":"beat Ken Paxton (R) for an open Republican seat"},{"st":"Virginia","w":"Mark Warner","p":"D","k":"re","n":""},{"st":"West Virginia","w":"Shelley Moore Capito","p":"R","k":"re","n":""},{"st":"Wyoming","w":"Harriet Hageman","p":"R","k":"open","n":""}],"flips":9},"house":{"D":257,"R":172,"unc":6,"asofh":"2026-11-18","before":"218 Republicans, 214 Democrats, 1 independent, 2 vacant","runoff":"Louisiana's 5th and 6th districts go to runoffs on Dec. 12, 2026.","need":218},"src":[["Associated Press race calls, as reported by CNN, CNBC and Yahoo News (Nov. 4-9, 2026)","https://www.cnbc.com/2026/11/03/midterm-elections-2026-live-updates.html"],["Mississippi: AP call for Scott Colom, Nov. 11, 2026 (NPR); Alaska count and Nov. 18 ranked-choice date (Alaska Public Media, Nov. 9)","https://www.npr.org/2026/11/11/g-s1-151688/mississippi-senate-race-scott-colom"],["House: AP count of 255 Democratic seats with 12 races uncalled after S.C. 2nd was called for Joe Wilson (R), Nov. 11, 2026 (AP via PBS and Yahoo News)","https://www.pbs.org/newshour/politics/more-than-a-dozen-key-races-remain-too-early-to-call-one-week-after-election-day"],["Alaska: AP call for Mary Peltola, Nov. 17, 2026; final count of 50.1% of first choices (FairVote, from the Alaska Division of Elections cast vote record); Senate count complete (Washington Post, Nov. 18)","https://www.washingtonpost.com/politics/2026/11/18/two-weeks-later-senate-vote-count-is-complete-house-nearly-finished/"],["House: Democrats have won 257 seats (Yahoo News, Nov. 18, 2026); AP called Alaska's House seat for Rep. Nick Begich (R) on Nov. 18, leaving 6 races uncalled (U.S. News, Nov. 19)","https://www.usnews.com/news/national-news/articles/2026-midterm-results-which-races-are-still-undecided"],["State-by-state Senate list cross-checked between two results roundups (California Today master guide, AP counts as of Nov. 8; The World Data, Nov. 4)","https://californiatoday.com/guides/elections/2026-midterm-election-results-master-guide/"]]}
+{
+ "asof": "2026-12-05",
+ "sworn": "2027-01-03",
+ "note": "These are projected results from news decision desks (the Associated Press), not official. States are still counting and certifying. Each state's certified result and the House Clerk's official list of members-elect will replace them.",
+ "senate": {
+  "D": 56,
+  "R": 44,
+  "unc": 0,
+  "before": "53 Republicans, 45 Democrats, 2 independents who vote with Democrats",
+  "dnote": "Democrats' 56 includes the two independents who vote with them (Angus King and Bernie Sanders), whose seats were not up this year.",
+  "races": [
+   {
+    "st": "Alabama",
+    "w": "Barry Moore",
+    "p": "R",
+    "k": "open",
+    "n": ""
+   },
+   {
+    "st": "Alaska",
+    "w": "Mary Peltola",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Sen. Dan Sullivan (R); AP call Nov. 17. Final count gave her just over 50% of first-choice votes, so no ranked-choice rounds were needed"
+   },
+   {
+    "st": "Arkansas",
+    "w": "Tom Cotton",
+    "p": "R",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Colorado",
+    "w": "John Hickenlooper",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Delaware",
+    "w": "Chris Coons",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Florida (special)",
+    "w": "Ashley Moody",
+    "p": "R",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Georgia",
+    "w": "Jon Ossoff",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Idaho",
+    "w": "Jim Risch",
+    "p": "R",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Illinois",
+    "w": "Juliana Stratton",
+    "p": "D",
+    "k": "open",
+    "n": ""
+   },
+   {
+    "st": "Iowa",
+    "w": "Josh Turek",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Ashley Hinson (R) for an open Republican seat"
+   },
+   {
+    "st": "Kansas",
+    "w": "Adam Hamilton",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Sen. Roger Marshall (R)"
+   },
+   {
+    "st": "Kentucky",
+    "w": "Andy Barr",
+    "p": "R",
+    "k": "open",
+    "n": ""
+   },
+   {
+    "st": "Louisiana",
+    "w": "Julia Letlow",
+    "p": "R",
+    "k": "open",
+    "n": ""
+   },
+   {
+    "st": "Maine",
+    "w": "Troy Jackson",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Sen. Susan Collins (R)"
+   },
+   {
+    "st": "Massachusetts",
+    "w": "Ed Markey",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Michigan",
+    "w": "Abdul El-Sayed",
+    "p": "D",
+    "k": "open",
+    "n": ""
+   },
+   {
+    "st": "Minnesota",
+    "w": "Peggy Flanagan",
+    "p": "D",
+    "k": "open",
+    "n": ""
+   },
+   {
+    "st": "Mississippi",
+    "w": "Scott Colom",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Sen. Cindy Hyde-Smith (R); AP call Nov. 11, Hyde-Smith conceded"
+   },
+   {
+    "st": "Montana",
+    "w": "Kurt Alme",
+    "p": "R",
+    "k": "open",
+    "n": ""
+   },
+   {
+    "st": "Nebraska",
+    "w": "Pete Ricketts",
+    "p": "R",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "New Hampshire",
+    "w": "Chris Pappas",
+    "p": "D",
+    "k": "open",
+    "n": ""
+   },
+   {
+    "st": "New Jersey",
+    "w": "Cory Booker",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "New Mexico",
+    "w": "Ben Ray Luján",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "North Carolina",
+    "w": "Roy Cooper",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Michael Whatley (R) for an open Republican seat"
+   },
+   {
+    "st": "Ohio (special)",
+    "w": "Sherrod Brown",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Sen. Jon Husted (R); Husted's appointment ends Dec. 15 under Ohio law, the earliest day Brown can be sworn in"
+   },
+   {
+    "st": "Oklahoma",
+    "w": "Kevin Hern",
+    "p": "R",
+    "k": "open",
+    "n": "sworn in early on Nov. 30, 2026, replacing appointed Sen. Alan Armstrong"
+   },
+   {
+    "st": "Oregon",
+    "w": "Jeff Merkley",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Rhode Island",
+    "w": "Jack Reed",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "South Carolina",
+    "w": "Annie Andrews",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Sen. Darline Graham (R)"
+   },
+   {
+    "st": "South Dakota",
+    "w": "Mike Rounds",
+    "p": "R",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Tennessee",
+    "w": "Bill Hagerty",
+    "p": "R",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Texas",
+    "w": "James Talarico",
+    "p": "D",
+    "k": "flip",
+    "n": "beat Ken Paxton (R) for an open Republican seat"
+   },
+   {
+    "st": "Virginia",
+    "w": "Mark Warner",
+    "p": "D",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "West Virginia",
+    "w": "Shelley Moore Capito",
+    "p": "R",
+    "k": "re",
+    "n": ""
+   },
+   {
+    "st": "Wyoming",
+    "w": "Harriet Hageman",
+    "p": "R",
+    "k": "open",
+    "n": ""
+   }
+  ],
+  "flips": 9
+ },
+ "house": {
+  "D": 260,
+  "R": 173,
+  "unc": 2,
+  "asofh": "2026-12-04",
+  "before": "218 Republicans, 214 Democrats, 1 independent, 2 vacant",
+  "runoff": "Louisiana's 5th (Patricia Moore, D, vs. Gabe Firment, R) and 6th (Chauna Banks, D, vs. Blake Miguez, R) districts go to runoffs on Dec. 12, 2026. Minnesota's 1st: the AP called it for Democrat Jake Johnson on Dec. 3 after a recount confirmed his lead over Rep. Brad Finstad (R); certification expected Dec. 8.",
+  "need": 218
+ },
+ "src": [
+  [
+   "Associated Press race calls, as reported by CNN, CNBC and Yahoo News (Nov. 4-9, 2026)",
+   "https://www.cnbc.com/2026/11/03/midterm-elections-2026-live-updates.html"
+  ],
+  [
+   "Mississippi: AP call for Scott Colom, Nov. 11, 2026 (NPR); Alaska count and Nov. 18 ranked-choice date (Alaska Public Media, Nov. 9)",
+   "https://www.npr.org/2026/11/11/g-s1-151688/mississippi-senate-race-scott-colom"
+  ],
+  [
+   "House: AP count of 255 Democratic seats with 12 races uncalled after S.C. 2nd was called for Joe Wilson (R), Nov. 11, 2026 (AP via PBS and Yahoo News)",
+   "https://www.pbs.org/newshour/politics/more-than-a-dozen-key-races-remain-too-early-to-call-one-week-after-election-day"
+  ],
+  [
+   "Alaska: AP call for Mary Peltola, Nov. 17, 2026; final count of 50.1% of first choices (FairVote, from the Alaska Division of Elections cast vote record); Senate count complete (Washington Post, Nov. 18)",
+   "https://www.washingtonpost.com/politics/2026/11/18/two-weeks-later-senate-vote-count-is-complete-house-nearly-finished/"
+  ],
+  [
+   "House: Democrats have won 257 seats (Yahoo News, Nov. 18, 2026); AP called Alaska's House seat for Rep. Nick Begich (R) on Nov. 18, leaving 6 races uncalled (U.S. News, Nov. 19)",
+   "https://www.usnews.com/news/national-news/articles/2026-midterm-results-which-races-are-still-undecided"
+  ],
+  [
+   "State-by-state Senate list cross-checked between two results roundups (California Today master guide, AP counts as of Nov. 8; The World Data, Nov. 4)",
+   "https://californiatoday.com/guides/elections/2026-midterm-election-results-master-guide/"
+  ],
+  [
+   "House: Democrats at 260 seats with 2 races uncalled (Louisiana runoffs); AP called Minnesota's 1st for Jake Johnson on Dec. 3 (Newsweek, updated Dec. 4, 2026; news)",
+   "https://newsweek.com/democrats-may-still-win-3-more-house-seats-map-shows-uncalled-midterm-races-12787261"
+  ],
+  [
+   "Oklahoma: Hern sworn in to the Senate and Tedford to the House, Nov. 30, 2026 (Roll Call; news)",
+   "https://rollcall.com/2026/11/30/oklahomas-armstrong-out-hern-and-tedford-in"
+  ],
+  [
+   "Ohio: Husted's appointment ends Dec. 15 under state law; no swearing-in date announced for Brown (Ohio Capital Journal, Nov. 13, 2026; news)",
+   "https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/"
+  ]
+ ]
+}

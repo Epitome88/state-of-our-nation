@@ -1,8 +1,8 @@
 {
- "asof": "2026-11-19",
+ "asof": "2026-12-05",
  "sworn": "2027-01-03",
  "house_ready": false,
- "note": "Senate winners are AP projections until each state certifies. The House list will be added from the House Clerk's official list of members-elect.",
+ "note": "Senate winners are AP projections until each state certifies. The House list will be added from the House Clerk's official list of members-elect, which had not been published as of December 5, 2026.",
  "roles": [
   {
    "id": "M001212",
@@ -264,7 +264,7 @@
    "party": "Democrat",
    "start": "2026-12-15",
    "end": "2029-01-03",
-   "note": "Won the November 3, 2026 special election for the rest of JD Vance's term. Ohio certifies the result by December 4; the date shown is the latest expected swearing-in and will be corrected to the actual date.",
+   "note": "Won the November 3, 2026 special election for the rest of JD Vance's term. Ohio certified the result by December 4. Husted's appointment ends December 15 under Ohio law, the earliest day Brown can take the oath; no swearing-in date has been announced (Ohio Capital Journal, news).",
    "kind": "congress",
    "office": "U.S. Senator",
    "where": "OH"
@@ -274,8 +274,9 @@
    "chamber": "Senate",
    "state": "OK",
    "party": "Republican",
-   "start": "2027-01-03",
+   "start": "2026-11-30",
    "end": "2033-01-03",
+   "note": "Won the November 3, 2026 election for a full term starting January 3, 2027, and was sworn in early on November 30, 2026 to finish Mullin's term (Roll Call; Bloomberg Government, news).",
    "kind": "congress",
    "office": "U.S. Senator",
    "where": "OK"
@@ -378,6 +379,18 @@
    "kind": "congress",
    "office": "U.S. Senator",
    "where": "WY"
+  },
+  {
+   "id": "x-120-marktedford",
+   "kind": "congress",
+   "office": "U.S. Representative",
+   "chamber": "House",
+   "where": "OK-1",
+   "state": "OK",
+   "party": "Republican",
+   "start": "2026-11-30",
+   "end": "2027-01-03",
+   "note": "Tulsa businessman and former Oklahoma state House member. Won the November 3, 2026 election for the rest of Kevin Hern's term and was sworn in November 30, 2026 (Roll Call, news)."
   }
  ],
  "people": [
@@ -479,6 +492,15 @@
    "roles": [],
    "photo": null,
    "elect": true
+  },
+  {
+   "id": "x-120-marktedford",
+   "name": "Mark Tedford",
+   "sort": "Tedford, Mark",
+   "ids": {},
+   "roles": [],
+   "photo": null,
+   "elect": true
   }
  ],
  "edits": [
@@ -494,7 +516,21 @@
    "state": "OH",
    "match_end": null,
    "end": "2026-12-15",
-   "note": "Appointed in January 2025; lost the November 3, 2026 special election to Sherrod Brown. Leaves when Brown is sworn in (by mid-December 2026)."
+   "note": "Appointed in January 2025; lost the November 3, 2026 special election to Sherrod Brown. Under Ohio law his appointment ends December 15, 2026 (Ohio Capital Journal, news)."
+  },
+  {
+   "id": "A000383",
+   "state": "OK",
+   "match_end": "2027-01-03",
+   "end": "2026-11-30",
+   "note": "Appointed March 2026 after Markwayne Mullin became Homeland Security secretary; state law barred him from running. Left office when Kevin Hern was sworn in on November 30, 2026 (Roll Call, news)."
+  },
+  {
+   "id": "H001082",
+   "state": "OK",
+   "match_end": "2027-01-03",
+   "end": "2026-11-27",
+   "note": "Resigned the House seat on Friday, November 27, 2026, to be sworn in early to the Senate (Roll Call, news)."
   }
  ]
 }

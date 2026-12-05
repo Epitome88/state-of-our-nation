@@ -585,12 +585,65 @@ a.ref-n:hover{background:var(--ink) !important}
 .sg-layers{display:grid;gap:2px;margin:10px 0;text-align:center}.sg-layers>div{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:9px 10px;display:grid;gap:3px}.sg-layers>div span{font-size:13px;color:var(--muted)}.sg-layers>i{font-style:normal;color:var(--muted);font-size:11px}
 .sg-list{display:grid;gap:10px}.sg-card p{margin:4px 0;font-size:14px}.sg-card h4 small{color:var(--muted);font-family:var(--mono);font-size:12px}
 .mil-laws li{margin:0 0 8px}.mil-srcs{font-size:13px;color:var(--muted)}
+/* USPTO tab */
+#viewIP{--ip0:#2f5d8a;--ip1:#8a5a1f;--ip2:#5b3f86}
+.ip-c0{--ipc:var(--ip0)}.ip-c1{--ipc:var(--ip1)}.ip-c2{--ipc:var(--ip2)}
+.ip-pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:8px 0}
+.ip-pk{display:flex;flex-direction:column;gap:4px;padding:14px;border:1px solid var(--rule);border-top:5px solid var(--ipc);border-radius:8px;background:var(--card);color:var(--ink);text-decoration:none}
+.ip-pk b{font-size:16px}.ip-pk span{color:var(--muted);font-size:14px}.ip-pk em{font-style:normal;color:var(--ipc);font-weight:600;margin-top:auto}
+.ip-cmpw{overflow-x:auto}.ip-cmp{min-width:620px}.ip-cmp th.ip-c0,.ip-cmp th.ip-c1,.ip-cmp th.ip-c2{color:#fff;background:var(--ipc)}
+.ip-cmp td{vertical-align:top;font-size:14px}
+.ip-org{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.ip-orgc{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px}
+.ip-orgc h4{margin:10px 0 2px}.ip-orgh{display:flex;gap:12px;align-items:center}
+.ip-orgh small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
+.ip-ini{flex:0 0 56px;height:56px;border-radius:50%;background:var(--paper);border:2px solid var(--brass);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:20px;color:var(--muted)}
+.ip-ul{margin:6px 0;padding-left:20px}.ip-ul li{margin:3px 0}
+.ip-chart{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:10px 0}
+.ip-col{display:flex;flex-direction:column;align-items:stretch}
+.ip-n{border:1px solid var(--rule);border-radius:6px;padding:7px 9px;background:var(--card);text-align:center;font-size:14px}
+.ip-top{background:var(--navy);color:#fff;border-color:var(--navy);font-weight:600}
+.ip-c0b{background:var(--ip0);color:#fff;border-color:var(--ip0);font-weight:600}.ip-c2b{background:var(--ip2);color:#fff;border-color:var(--ip2);font-weight:600}.ip-c1b{background:var(--ip1)}
+.ip-kids{display:flex;gap:6px;margin-top:8px;border-top:2px solid var(--rule);padding-top:8px}.ip-kids .ip-n{flex:1}
+.ip-s{font-size:13px}.ip-c0s{border-left:4px solid var(--ip0)}.ip-c1s{border-left:4px solid var(--ip1)}
+.ip-tl{list-style:none;padding:0;margin:8px 0;border-left:3px solid var(--brass);margin-left:6px}
+.ip-tl li{position:relative;padding:0 0 10px 18px}.ip-tl li:before{content:"";position:absolute;left:-8px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--paper);border:2px solid var(--brass)}
+.ip-tl b{display:inline-block;min-width:46px;font-family:var(--mono)}
+.ip-w5{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:10px 0}
+.ip-w{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:12px 14px}
+.ip-w h4{margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.ip-wk{font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--navy);color:#fff;border-radius:4px;padding:2px 6px}
+.ip-dl dt{font-weight:600;margin-top:6px}.ip-dl dd{margin:2px 0 0}
+.ip-flow{list-style:none;counter-reset:f;padding:0;margin:10px 0}
+.ip-flow li{counter-increment:f;position:relative;margin:0 0 0 18px;padding:0 0 16px 30px;border-left:3px solid var(--ip0)}
+.ip-flow.ip-f1 li{border-left-color:var(--ip1)}.ip-flow.ip-f2 li{border-left-color:var(--ip2)}
+.ip-flow li:last-child{border-left-color:transparent}
+.ip-flow li:before{content:counter(f);position:absolute;left:-16px;top:-2px;width:28px;height:28px;border-radius:50%;background:var(--ip0);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.ip-flow.ip-f1 li:before{background:var(--ip1)}.ip-flow.ip-f2 li:before{background:var(--ip2)}
+.ip-flow b{display:block}.ip-flow span{display:block;color:var(--ink)}
+.ip-ent{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.ip-ent button{border:1px solid var(--rule);background:var(--card);border-radius:16px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
+.ip-ent button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ip-fees td:not(:first-child),.ip-fees th:not(:first-child){text-align:right;white-space:nowrap}
+.ip-fees .on{font-weight:700;background:rgba(184,140,60,.12)}
+.ip-fg{margin:14px 0 4px}.ip-gr td{font-weight:700;background:var(--paper)}
+.ip-chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px;margin:4px 0 8px}
+.ip-chips div{border:1px solid var(--rule);border-left:4px solid var(--ip2);border-radius:5px;padding:5px 8px}
+.ip-chips b{display:block;font-size:14px}.ip-chips span{font-size:13px;color:var(--muted)}
+.ip-note{background:rgba(91,63,134,.08);border-left:4px solid var(--ip2);padding:8px 12px;border-radius:4px;font-weight:600}
+.ip-dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:middle}
+.ip-dot.ip-c0b{background:var(--ip0)}.ip-dot.ip-c1b{background:var(--ip1)}.ip-dot.ip-c2b{background:var(--ip2)}
+.ip-bars{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.ip-bar{display:grid;grid-template-columns:minmax(140px,2fr) 3fr auto;gap:10px;align-items:center;font-size:14px}
+.ip-bt{height:14px;background:var(--paper);border:1px solid var(--rule);border-radius:7px;overflow:hidden}.ip-bt i{display:block;height:100%;background:var(--ip0)}
+.ip-bar b{font-family:var(--mono);min-width:70px;text-align:right}
+@media (max-width:560px){.ip-bar{grid-template-columns:1fr auto}.ip-bt{grid-column:1/3;grid-row:2}}
 </style>
 </head>
 <body>
 <header class="mast"><div class="wrap">
   <div class="brand"><h1>The State Of Our Nation</h1><p>Who holds power in the United States government, how they got there, and where it's recorded.</p></div>
-  <nav class="tabs" aria-label="Sections"><a href="#how" id="tabHow">How it works</a><a href="#agencies" id="tabAg">Agencies</a><a href="#military" id="tabMil">Armed Forces</a><a href="#courts" id="tabCourts">Courts</a><a href="#budget" id="tabBud">Budget</a><a href="#contracting" id="tabCon">Contracting</a><a href="#immigration" id="tabImm">Immigration</a><a href="#people" id="tabPeople">People</a><a href="#connections" id="tabConn">Connections</a><a href="#careers" id="tabCar">Careers</a><a href="#elections" id="tabElec">Elections</a><a href="#states" id="tabSt">State and local</a><a href="#laws" id="tabLaws">Laws</a><a href="#learn" id="tabLearn">Learn</a><a href="#reps" id="tabReps">Find my reps</a><a href="#search" id="tabSearch">Search</a><a href="#lobbying" id="tabLobby">Lobbying</a><a href="#library" id="tabLib">Library</a><a href="#references" id="tabRef">References</a></nav>
+  <nav class="tabs" aria-label="Sections"><a href="#how" id="tabHow">How it works</a><a href="#agencies" id="tabAg">Agencies</a><a href="#military" id="tabMil">Armed Forces</a><a href="#courts" id="tabCourts">Courts</a><a href="#budget" id="tabBud">Budget</a><a href="#contracting" id="tabCon">Contracting</a><a href="#immigration" id="tabImm">Immigration</a><a href="#uspto" id="tabIP">USPTO</a><a href="#people" id="tabPeople">People</a><a href="#connections" id="tabConn">Connections</a><a href="#careers" id="tabCar">Careers</a><a href="#elections" id="tabElec">Elections</a><a href="#states" id="tabSt">State and local</a><a href="#laws" id="tabLaws">Laws</a><a href="#learn" id="tabLearn">Learn</a><a href="#reps" id="tabReps">Find my reps</a><a href="#search" id="tabSearch">Search</a><a href="#lobbying" id="tabLobby">Lobbying</a><a href="#library" id="tabLib">Library</a><a href="#references" id="tabRef">References</a></nav>
 </div></header>
 
 <div id="viewHow" hidden></div>
@@ -599,6 +652,7 @@ a.ref-n:hover{background:var(--ink) !important}
 <div id="viewCourts" hidden></div>
 <div id="viewCon" hidden></div>
 <div id="viewImm" hidden></div>
+<div id="viewIP" hidden></div>
 <div id="viewConn" hidden></div><div id="viewCar" hidden></div><div id="viewBud" hidden></div><div id="viewElec" hidden></div><div id="viewSt" hidden></div>
 <div id="viewRef" hidden></div>
 <div id="viewLaws" hidden></div>
@@ -816,7 +870,7 @@ function profile(id){
 }
 function closeSheet(){ $("#sheet").classList.remove("open"); document.body.style.overflow=""; }
 let lastView="how";
-function showView(v){ lastView=v; $("#viewSt").hidden=v!=="states"; $("#tabSt").classList.toggle("on",v==="states"); $("#viewElec").hidden=v!=="elections"; $("#tabElec").classList.toggle("on",v==="elections"); $("#viewBud").hidden=v!=="budget"; $("#tabBud").classList.toggle("on",v==="budget"); $("#viewCar").hidden=v!=="careers"; $("#tabCar").classList.toggle("on",v==="careers"); $("#viewConn").hidden=v!=="connections"; $("#tabConn").classList.toggle("on",v==="connections"); $("#viewRef").hidden=v!=="references"; $("#tabRef").classList.toggle("on",v==="references"); $("#viewImm").hidden=v!=="immigration"; $("#tabImm").classList.toggle("on",v==="immigration"); $("#viewCon").hidden=v!=="contracting"; $("#tabCon").classList.toggle("on",v==="contracting"); $("#viewCourts").hidden=v!=="courts"; $("#tabCourts").classList.toggle("on",v==="courts"); $("#viewMil").hidden=v!=="military"; $("#tabMil").classList.toggle("on",v==="military"); if(v==="military") MIL.show(); $("#viewAg").hidden=v!=="agencies"; $("#tabAg").classList.toggle("on",v==="agencies"); if(v==="agencies") AGTAB.show(); $("#viewHow").hidden=v!=="how"; $("#viewPeople").hidden=v!=="people"; $("#viewLaws").hidden=v!=="laws"; $("#viewLib").hidden=v!=="library"; $("#tabLib").classList.toggle("on",v==="library"); $("#viewLearn").hidden=v!=="learn"; $("#viewReps").hidden=v!=="reps"; $("#viewSearch").hidden=v!=="search"; $("#viewLobby").hidden=v!=="lobbying"; $("#tabLobby").classList.toggle("on",v==="lobbying"); $("#tabSearch").classList.toggle("on",v==="search"); $("#tabReps").classList.toggle("on",v==="reps"); $("#tabLearn").classList.toggle("on",v==="learn"); $("#tabHow").classList.toggle("on",v==="how"); $("#tabPeople").classList.toggle("on",v==="people"); $("#tabLaws").classList.toggle("on",v==="laws"); }
+function showView(v){ lastView=v; $("#viewIP").hidden=v!=="uspto"; $("#tabIP").classList.toggle("on",v==="uspto"); $("#viewSt").hidden=v!=="states"; $("#tabSt").classList.toggle("on",v==="states"); $("#viewElec").hidden=v!=="elections"; $("#tabElec").classList.toggle("on",v==="elections"); $("#viewBud").hidden=v!=="budget"; $("#tabBud").classList.toggle("on",v==="budget"); $("#viewCar").hidden=v!=="careers"; $("#tabCar").classList.toggle("on",v==="careers"); $("#viewConn").hidden=v!=="connections"; $("#tabConn").classList.toggle("on",v==="connections"); $("#viewRef").hidden=v!=="references"; $("#tabRef").classList.toggle("on",v==="references"); $("#viewImm").hidden=v!=="immigration"; $("#tabImm").classList.toggle("on",v==="immigration"); $("#viewCon").hidden=v!=="contracting"; $("#tabCon").classList.toggle("on",v==="contracting"); $("#viewCourts").hidden=v!=="courts"; $("#tabCourts").classList.toggle("on",v==="courts"); $("#viewMil").hidden=v!=="military"; $("#tabMil").classList.toggle("on",v==="military"); if(v==="military") MIL.show(); $("#viewAg").hidden=v!=="agencies"; $("#tabAg").classList.toggle("on",v==="agencies"); if(v==="agencies") AGTAB.show(); $("#viewHow").hidden=v!=="how"; $("#viewPeople").hidden=v!=="people"; $("#viewLaws").hidden=v!=="laws"; $("#viewLib").hidden=v!=="library"; $("#tabLib").classList.toggle("on",v==="library"); $("#viewLearn").hidden=v!=="learn"; $("#viewReps").hidden=v!=="reps"; $("#viewSearch").hidden=v!=="search"; $("#viewLobby").hidden=v!=="lobbying"; $("#tabLobby").classList.toggle("on",v==="lobbying"); $("#tabSearch").classList.toggle("on",v==="search"); $("#tabReps").classList.toggle("on",v==="reps"); $("#tabLearn").classList.toggle("on",v==="learn"); $("#tabHow").classList.toggle("on",v==="how"); $("#tabPeople").classList.toggle("on",v==="people"); $("#tabLaws").classList.toggle("on",v==="laws"); }
 function route(){ const h=location.hash.slice(1);
   if(h.startsWith("p-")){ $("#crumbs").innerHTML=""; profile(h.slice(2)); }
   else if(h.startsWith("o-")) officePage(h.slice(2));
@@ -838,6 +892,7 @@ function route(){ const h=location.hash.slice(1);
   else if(h==="connections"||h.startsWith("connections/")){ closeSheet(); showView("connections"); CONN.go(h.slice(12)); }
   else if(h==="references"||h.startsWith("references/")){ closeSheet(); showView("references"); REF.go(h.slice(11)); }
   else if(h==="immigration"||h.startsWith("immigration/")){ closeSheet(); showView("immigration"); IMM.go(h.slice(12)); }
+  else if(h==="uspto"||h.startsWith("uspto/")){ closeSheet(); showView("uspto"); IP.go(h.slice(6)); }
   else if(h==="contracting"||h.startsWith("contracting/")){ closeSheet(); showView("contracting"); CON.go(h.slice(12)); }
   else if(h==="courts"||h.startsWith("courts/")){ closeSheet(); showView("courts"); CRT.go(h.slice(7)); }
   else if(h==="military"||h.startsWith("military/")){ closeSheet(); showView("military"); MIL.go(h.slice(9)); }
@@ -1133,7 +1188,7 @@ const REF=(()=>{
      <div class="ref-mix" role="img" aria-label="${govN} .gov or .mil sources, ${othN} other websites, ${txtN} cited by name"><span class="g" style="flex:${govN}"></span><span class="o" style="flex:${othN}"></span><span class="t" style="flex:${txtN||0.0001}"></span></div>
      <p class="ref-key"><span class="ref-tag gov">.gov or .mil site</span> ${govN} · <span class="ref-tag oth">Other site (includes official sites like usps.com and amtrak.com, plus some news and research sites)</span> ${othN} · <span class="ref-tag txt">Cited by name</span> ${txtN}. No Wikipedia, Wikidata or Wikimedia anywhere.</p>
      <h3 class="lh" id="fresh">How fresh is this app?</h3><p class="src">When each part was last checked against its sources, oldest first. A part is flagged when it hasn't been checked in 90 days (30 for election results and judicial nominations), or when a known change date has passed.</p>${(()=>{ const ks=Object.keys(CHK), bad=ks.filter(k=>fresh(k).st!=="ok"); return `<p><b>${bad.length?`⚠ ${bad.length} of ${ks.length} parts need a recheck.`:`All ${ks.length} parts are up to date.`}</b></p>`; })()}
-     <table class="ln-tbl fresh-tbl"><thead><tr><th>Part</th><th>Last checked</th><th>Status</th></tr></thead><tbody>${Object.keys(CHK).sort((a,b)=>CHK[a][0].localeCompare(CHK[b][0])).map(k=>{ const f=fresh(k), N={people:"People",offices:"Offices",agencies:"Agencies (heads)",allag:"Every federal agency",military:"Armed Forces",courts:"Courts",contracting:"Contracting",immigration:"Immigration",next:"2026 election results",reps:"Find my reps",laws:"Laws and votes",references:"References",careers:"Careers",states:"State and local",elections:"Elections",budget:"Budget",connections:"Connections",judicial:"Judicial nominations"}; return `<tr><td>${esc(N[k]||k)}<br><small>${esc(CHK[k][1])}</small></td><td>${fmtDate(CHK[k][0])}<br><small>${f.age} day${f.age===1?"":"s"} ago</small></td><td>${f.st==="ok"?`<span class="fresh-ok">Up to date</span>`:`<span class="fresh-flag">⚠ ${f.st==="due"?"Recheck due":"May be out of date"}</span>`}${f.why?`<br><small>${esc(f.why)}</small>`:""}</td></tr>`; }).join("")}</tbody></table>
+     <table class="ln-tbl fresh-tbl"><thead><tr><th>Part</th><th>Last checked</th><th>Status</th></tr></thead><tbody>${Object.keys(CHK).sort((a,b)=>CHK[a][0].localeCompare(CHK[b][0])).map(k=>{ const f=fresh(k), N={people:"People",offices:"Offices",agencies:"Agencies (heads)",allag:"Every federal agency",military:"Armed Forces",courts:"Courts",contracting:"Contracting",immigration:"Immigration",uspto:"USPTO",next:"2026 election results",reps:"Find my reps",laws:"Laws and votes",references:"References",careers:"Careers",states:"State and local",elections:"Elections",budget:"Budget",connections:"Connections",judicial:"Judicial nominations"}; return `<tr><td>${esc(N[k]||k)}<br><small>${esc(CHK[k][1])}</small></td><td>${fmtDate(CHK[k][0])}<br><small>${f.age} day${f.age===1?"":"s"} ago</small></td><td>${f.st==="ok"?`<span class="fresh-ok">Up to date</span>`:`<span class="fresh-flag">⚠ ${f.st==="due"?"Recheck due":"May be out of date"}</span>`}${f.why?`<br><small>${esc(f.why)}</small>`:""}</td></tr>`; }).join("")}</tbody></table>
      <h3 class="lh">Most-cited websites</h3><div class="ref-bars">${top.map(([d,c])=>`<button type="button" class="ref-bar" data-rq="${esc(d)}"><span class="l">${esc(d)}</span><span class="b"><i style="width:${Math.max(4,c/mx*100)}%"></i></span><span class="c">${c}</span></button>`).join("")}</div>
      <h3 class="lh">All references</h3>
      <div class="crt-bar"><input type="search" id="refQ" placeholder="Search titles and web addresses" aria-label="Search references" value="${esc(q)}">
@@ -1156,6 +1211,124 @@ const REF=(()=>{
   return { go, watch };
 })();
 REF.watch();
+
+
+// ===== USPTO tab: patents, trademarks, copyrights =====
+const IP=(()=>{
+  let C=null, shell=false, cur="", ent=2;
+  const SUBS=[["","Overview"],["patents","Patents"],["trademarks","Trademarks"],["copyrights","Copyrights"],["forms","Forms & laws"],["costs","Costs"]];
+  const sl=k=>C.src[k]?`<a href="${esc(C.src[k][1])}" target="_blank" rel="noopener">${esc(C.src[k][0])}</a>`:"";
+  const src=keys=>{ const L=[...new Set(keys||[])].map(sl).filter(Boolean); return L.length?`<p class="src crt-src">Sources: ${L.join("; ")}</p>`:""; };
+  const $$=n=>"$"+Number(n).toLocaleString("en-US");
+  const ENT=["Large","Small","Micro"];
+  const crNew=()=>TODAY>=C.crdate;
+  function w5(list){ return `<div class="ip-w5">${list.map(([k,h,body])=>`<section class="ip-w"><h4><span class="ip-wk">${k}</span>${esc(h)}</h4>${body}</section>`).join("")}</div>`; }
+  const ul=a=>`<ul class="ip-ul">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+  const dl=a=>`<dl class="ip-dl">${a.map(x=>`<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>`;
+  function flow(steps,cls){ return `<ol class="ip-flow ${cls||""}">${steps.map(s=>`<li><b>${esc(s[0])}</b><span>${esc(s[1])}</span>${s[2]?src(s[2]):""}</li>`).join("")}</ol>`; }
+  function ov(){
+    const cols=C.compare.cols;
+    return `<p class="how-intro">Three kinds of protection, two agencies. The <b>USPTO</b> (Commerce Department) examines and grants <b>patents</b> for inventions and registers <b>trademarks</b> for brands. The <b>U.S. Copyright Office</b> (Library of Congress) registers <b>copyrights</b> for creative work. Pick the tab for what you have, or compare them here.</p>
+     <h3 class="lh">Which one do I need?</h3>
+     <div class="ip-pick">
+      <a href="#uspto/patents" class="ip-pk ip-c0"><b>I invented something</b><span>A machine, process, product, chemical, new design or plant</span><em>Patent →</em></a>
+      <a href="#uspto/trademarks" class="ip-pk ip-c1"><b>I have a brand</b><span>A business name, product name, logo or slogan</span><em>Trademark →</em></a>
+      <a href="#uspto/copyrights" class="ip-pk ip-c2"><b>I made something creative</b><span>Writing, music, art, photos, video, software code</span><em>Copyright →</em></a>
+     </div>
+     <p class="src">Many products have all three: the invention (patent), the brand name (trademark) and the manual, packaging art or code (copyright).</p>
+     <h3 class="lh">Side by side</h3>
+     <div class="ip-cmpw"><table class="mil-tbl ip-cmp"><thead><tr><th></th>${cols.map((c,i)=>`<th class="ip-c${i}">${esc(c)}</th>`).join("")}</tr></thead>
+     <tbody>${C.compare.rows.map(r=>`<tr><td><b>${esc(r[0])}</b></td>${r.slice(1).map(x=>`<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${src(C.compare.src)}
+     <h3 class="lh">Who runs it</h3>
+     <div class="ip-org">${C.who.map(o=>`<div class="ip-orgc"><div class="ip-orgh"><span class="ip-ini" aria-hidden="true">${esc(o.init)}</span><div><b>${esc(o.head)}</b><small>${esc(o.title)}</small></div></div>
+       <h4>${esc(o.org)}</h4><p class="dp">${esc(o.parent)}</p>${ul(o.facts)}<p class="dp">Where</p><p>${esc(o.where)}</p>
+       <p><a href="#allag" data-ipag="${esc(o.ag)}">See it in the agency list →</a></p>${src(o.src)}</div>`).join("")}</div>
+     <p class="src">No official portraits could be loaded for these leaders, so initials are shown.</p>
+     <h3 class="lh">How the pieces fit</h3>
+     <div class="ip-chart" role="img" aria-label="Organization chart: Congress oversees the Library of Congress, home of the Copyright Office and Copyright Claims Board. The President oversees the Commerce Department and USPTO, which has Patents, Trademarks, the PTAB and the TTAB. Federal courts hear lawsuits and appeals.">
+      <div class="ip-col"><div class="ip-n ip-top">Congress</div><div class="crt-down"><span></span></div><div class="ip-n">Library of Congress</div><div class="crt-down"><span></span></div><div class="ip-n ip-c2b">U.S. Copyright Office</div><div class="ip-kids"><div class="ip-n ip-s">Registration</div><div class="ip-n ip-s">Copyright Claims Board</div></div></div>
+      <div class="ip-col"><div class="ip-n ip-top">President</div><div class="crt-down"><span></span></div><div class="ip-n">Department of Commerce</div><div class="crt-down"><span></span></div><div class="ip-n ip-c0b">USPTO</div><div class="ip-kids"><div class="ip-n ip-s ip-c0s">Patents · PTAB</div><div class="ip-n ip-s ip-c1s">Trademarks · TTAB</div></div></div>
+      <div class="ip-col"><div class="ip-n ip-top">Federal courts</div><div class="crt-down"><span></span></div><div class="ip-n">District courts</div><div class="crt-down"><span></span></div><div class="ip-n">Court of Appeals for the Federal Circuit</div><div class="ip-kids"><div class="ip-n ip-s">Infringement suits</div><div class="ip-n ip-s">Appeals from PTAB / TTAB</div></div></div>
+     </div>
+     <h3 class="lh">The people you'll deal with</h3>
+     <table class="mil-tbl"><tbody>${C.players.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table>${src(["afr","ccb","legalhelp"])}
+     <h3 class="lh">Why it exists</h3><div class="crt-grid">${C.why.map(c=>`<div class="crt-card"><h4>${esc(c[0])}</h4><p>${esc(c[1])}</p>${src(c[2])}</div>`).join("")}</div>
+     <h3 class="lh">How long things take now</h3>
+     <table class="mil-tbl"><thead><tr><th>What</th><th>First decision</th><th>All done</th></tr></thead><tbody>${C.pend.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])} <a class="src" href="${esc(C.src[r[3]][1])}" target="_blank" rel="noopener">source</a></td></tr>`).join("")}</tbody></table>
+     <h3 class="lh">When: key dates</h3>
+     <ol class="ip-tl">${C.history.map(h=>`<li><b>${esc(h[0])}</b><span>${esc(h[1])} <a class="src" href="${esc(C.src[h[2]][1])}" target="_blank" rel="noopener">source</a></span></li>`).join("")}</ol>
+     <h3 class="lh">What changed in 2025–2026</h3>
+     <div class="crt-grid">${C.changes.map(c=>`<div class="crt-card"><h4>${esc(c.h)}</h4><p>${esc(c.d)}</p>${src(c.src)}</div>`).join("")}</div>
+     <p class="src">As of ${fmtDate(C.asof)}. From uspto.gov, copyright.gov, ccb.gov, the Federal Register, the U.S. Code and the Supreme Court.</p>`; }
+  function feeTable(groups){
+    return `<div class="ip-ent" role="group" aria-label="Applicant size">${ENT.map((e,i)=>`<button type="button" data-ipent="${i}" aria-pressed="${i===ent}">${e} entity</button>`).join("")}</div>
+     <p class="src">Pick your size; see "Which price do I pay?" below. Online filing assumed.</p>
+     ${groups.map(g=>`<h4 class="ip-fg">${esc(g.g)}</h4><table class="mil-tbl ip-fees"><thead><tr><th>Fee</th>${ENT.map((e,i)=>`<th class="${i===ent?"on":""}">${e}</th>`).join("")}</tr></thead><tbody>${g.rows.map(r=>`<tr><td>${esc(r[0])}</td>${[1,2,3].map(i=>`<td class="${i-1===ent?"on":""}">${$$(r[i])}</td>`).join("")}</tr>`).join("")}</tbody></table>`).join("")}`; }
+  function patents(){ const P=C.patent;
+    return `<p class="how-intro">A patent lets you stop others from making, using, selling or importing your invention for a limited time. In exchange, the invention is published for everyone to learn from.</p>
+     ${w5([["What","Kinds of patents",`<table class="mil-tbl"><thead><tr><th>Type</th><th>Covers</th><th>Lasts</th></tr></thead><tbody>${P.types.map(t=>`<tr><td><b>${esc(t[0])}</b></td><td>${esc(t[1])}</td><td>${esc(t[2])}</td></tr>`).join("")}</tbody></table>${src(["usc35","prov"])}`],
+       ["Who","Who can apply and who can help",ul(P.who)+src(["howpat","aiinv","probono","legalhelp","prose"])],
+       ["When","Deadlines that matter",dl(P.when)+src(["usc35","prov","pct","fees"])],
+       ["Where","Where to file","<p>Online in <b>Patent Center</b> at uspto.gov, after creating a USPTO.gov account and verifying your identity. Paper filing costs $200 to $400 more. Free in-person help at Patent and Trademark Resource Center libraries and USPTO regional offices.</p>"+src(["howpat","fees","afr"])],
+       ["Why","Why get one","<p>To license or sell the invention, attract investors, or stop copycats. Without a patent, anyone may copy an invention once it's public. A patent only protects you in the countries that grant it.</p>"+src(["usc35","pct"])]])}
+     <h3 class="lh">How: step by step</h3>${flow(P.steps)}
+     <div class="crt-grid">${P.speed.map(x=>`<div class="crt-card"><h4>Need it faster?</h4><p>${esc(x)}</p>${src(["fees","design"])}</div>`).join("")}</div>
+     <h3 class="lh">Patent fees</h3><div id="ipPatFees">${feeTable(C.patfees)}</div>${src(["fees","feepdf","patfr"])}
+     <h3 class="lh">Which price do I pay?</h3>
+     <table class="mil-tbl"><thead><tr><th>Size</th><th>Who</th><th>Discount</th></tr></thead><tbody>${C.entity.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</tbody></table>
+     <p class="src">The micro entity income limit changes every year (usually in the fall); the current figure is on the USPTO micro entity page. Claiming a size you don't qualify for can make a patent unenforceable.</p>${src(["entity","micro","sb15a","usc123","uaia"])}`; }
+  function trademarks(){ const T=C.trademark;
+    return `<p class="how-intro">A trademark is the name, logo or slogan buyers use to recognize who's behind a product or service. You get some rights just by using it; federal registration makes those rights nationwide and much easier to enforce.</p>
+     ${w5([["What","Kinds of marks",dl(T.types)+src(["usc15","tmcost"])],
+       ["Who","Who can apply",ul(T.who)+src(["tmapply","tmreq"])],
+       ["When","Timing",dl(T.when)+src(["tmreq","fees"])],
+       ["Where","Where to file","<p>New applications: <b>Trademark Center</b>. Everything else (responses, statements of use, renewals): <b>TEAS</b>. Check status in <b>TSDR</b>. Search existing marks at tmsearch.uspto.gov. All are free to use except the filing fees.</p>"+src(["tmtools","tmsearch"])],
+       ["Why","Why register","<p>Registration gives nationwide notice of your claim, a legal presumption that you own the mark, the right to use ®, the right to sue in federal court, and a basis for registering abroad. It also lets Customs block counterfeit imports.</p>"+src(["usc15"])]])}
+     <h3 class="lh">How: step by step</h3>${flow(T.steps,"ip-f1")}
+     <h3 class="lh">Trademark fees</h3>
+     <table class="mil-tbl ip-fees"><thead><tr><th>Fee</th><th class="on">Online</th><th>Paper</th></tr></thead><tbody>${C.tmfees.map(g=>`<tr class="ip-gr"><td colspan="3">${esc(g.g)}</td></tr>`+g.rows.map(r=>`<tr><td>${esc(r[0])}</td><td class="on">${$$(r[1])}</td><td>${$$(r[2])}</td></tr>`).join("")).join("")}</tbody></table>
+     <p class="src">Almost every trademark fee is charged per class of goods or services. Paper filing is allowed only in rare cases.</p>${src(["feepdf","tm2025","tmaddl","tmfee"])}`; }
+  function copyrights(){ const R=C.copyright; const nw=crNew();
+    return `<p class="how-intro">Copyright protects original creative work the moment it's written down, recorded or saved. You don't have to register to own it, but registering is what lets you sue and win the strongest remedies.</p>
+     ${w5([["What","What it covers",`<div class="ip-chips">${R.what.map(w=>`<div><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join("")}</div><p>${esc(R.not)}</p>`+src(["circ1","circs","thaler"])],
+       ["Who","Who owns and registers it",ul(R.who)+src(["circ1","thaler"])],
+       ["When","Timing that matters",dl(R.when)+src(["crwhy","title17","crfaq"])],
+       ["Where","Where to file","<p>Online through the <b>Electronic Copyright Office (eCO)</b>, reached from the Registration Portal at copyright.gov. The Office is building a replacement system (ECS). Look up existing registrations in the Copyright Public Records System.</p>"+src(["crreg","crmod","cprs"])],
+       ["Why","Why register","<p>It creates a public record, is required before suing over a U.S. work, and, if done in time, lets you seek statutory damages and attorney's fees instead of proving actual losses.</p>"+src(["crwhy","title17"])]])}
+     <h3 class="lh">How: step by step</h3>${flow(R.steps,"ip-f2")}
+     <h3 class="lh">Small claims: the Copyright Claims Board</h3>${ul(R.ccb)}${src(["ccb","ccbfaq","smallclaims"])}
+     <h3 class="lh">Copyright fees</h3>
+     <p class="ip-note">${nw?"New fees took effect January 5, 2027.":"Fees go up January 5, 2027. File by January 4 to pay today's price."}</p>
+     <table class="mil-tbl ip-fees"><thead><tr><th>Fee</th><th class="${nw?"":"on"}">${nw?"Before Jan. 5, 2027":"Now"}</th><th class="${nw?"on":""}">${nw?"Now":"From Jan. 5, 2027"}</th></tr></thead><tbody>${C.crfees.map(g=>`<tr class="ip-gr"><td colspan="3">${esc(g.g)}</td></tr>`+g.rows.map(r=>`<tr><td>${esc(r[0])}</td><td class="${nw?"":"on"}">${$$(r[1])}</td><td class="${nw?"on":""}">${$$(r[2])}</td></tr>`).join("")).join("")}</tbody></table>${src(["crfees","crfinal","crnews","crstudy"])}`; }
+  function forms(){ return `<p class="how-intro">The forms and online systems you'll use, and the laws behind them. Online filing is cheaper and faster for all three.</p>
+     ${C.forms.map((g,i)=>`<h3 class="lh"><span class="ip-dot ip-c${i}b"></span>${esc(g.g)}</h3><p class="src">${esc(g.where)}</p><table class="mil-tbl crt-ft"><thead><tr><th>Form or system</th><th>What it's for</th></tr></thead><tbody>${g.items.map(x=>`<tr><td><b>${esc(x[0])}</b></td><td>${esc(x[1])}</td></tr>`).join("")}</tbody></table>${src(g.src)}`).join("")}
+     <h3 class="lh">Key laws</h3><table class="mil-tbl"><thead><tr><th>Law</th><th>Year</th><th>What it does</th></tr></thead><tbody>${C.laws.map(l=>`<tr><td><b>${esc(l[0])}</b></td><td>${esc(l[1])}</td><td>${esc(l[2])} <a class="src" href="${esc(C.src[l[3]][1])}" target="_blank" rel="noopener">source</a></td></tr>`).join("")}</tbody></table>`; }
+  function costs(){ const K=C.costs, nw=crNew(); const max=Math.max(...K.patent.map(r=>r[ent+1]));
+    return `<p class="how-intro">Estimated government fees for common cases, worked out from the official fee schedules. Professional help is extra.</p>
+     <h3 class="lh">Patents</h3>
+     <div class="ip-ent" role="group" aria-label="Applicant size">${ENT.map((e,i)=>`<button type="button" data-ipent="${i}" aria-pressed="${i===ent}">${e} entity</button>`).join("")}</div>
+     <div class="ip-bars">${K.patent.map(r=>`<div class="ip-bar"><span class="ip-bl">${esc(r[0])}</span><span class="ip-bt"><i style="width:${Math.max(2,100*r[ent+1]/max)}%"></i></span><b>${$$(r[ent+1])}</b></div>`).join("")}</div>
+     <p class="src">Bars are to scale for the size you picked. Large / small / micro for a utility patent through grant: ${$$(K.patent[1][1])} / ${$$(K.patent[1][2])} / ${$$(K.patent[1][3])}.</p>${src(["fees"])}
+     <h3 class="lh">Trademarks</h3>
+     <table class="mil-tbl ip-fees"><tbody>${K.trademark.map(r=>`<tr><td>${esc(r[0])}</td><td class="on">${$$(r[1])}</td></tr>`).join("")}</tbody></table>${src(["feepdf","tmcost"])}
+     <h3 class="lh">Copyrights</h3>
+     <table class="mil-tbl ip-fees"><thead><tr><th></th><th class="${nw?"":"on"}">${nw?"Before Jan. 5, 2027":"Now"}</th><th class="${nw?"on":""}">${nw?"Now":"From Jan. 5, 2027"}</th></tr></thead><tbody>${K.copyright.map(r=>`<tr><td>${esc(r[0])}</td><td class="${nw?"":"on"}">${$$(r[1])}</td><td class="${nw?"on":""}">${$$(r[2])}</td></tr>`).join("")}</tbody></table>${src(["crfees","crfinal","ccb"])}
+     <h3 class="lh">Good to know</h3>${ul(K.notes)}${src(["probono","legalhelp","prose","iac","ptabpb"])}`; }
+  function base(){ if(shell) return; shell=true;
+    $("#viewIP").innerHTML=`<div class="wrap"><div class="ln-crumb">USPTO</div><h2 class="ln-h">Patents, trademarks and copyrights</h2>
+     <nav class="mil-sub" aria-label="USPTO sections">${SUBS.map(([k,t])=>`<a href="#uspto${k?"/"+k:""}" data-ipn="${k}">${t}</a>`).join("")}</nav><div id="ipBody"><p class="src" style="padding:20px 0">Loading…</p></div></div>`;
+    $("#viewIP").addEventListener("click",e=>{ const b=e.target.closest("[data-ipent]"); if(b){ ent=+b.dataset.ipent; const y=window.scrollY; draw(cur); window.scrollTo(0,y); return; }
+      const a=e.target.closest("[data-ipag]"); if(a&&typeof AAF!=="undefined"){ AAF.q=a.dataset.ipag; AAF.b="all"; AAF.t="all"; } }); }
+  function draw(sub){ const key=SUBS.some(x=>x[0]===sub)?sub:"";
+    document.querySelectorAll("#viewIP .mil-sub a").forEach(a=>a.classList.toggle("on",a.dataset.ipn===key));
+    if(!C) return;
+    $("#ipBody").innerHTML=({patents,trademarks,copyrights,forms,costs}[key]||ov)(); }
+  function go(sub){ base(); cur=(sub||"").split("/")[0];
+    if(!C){ draw(cur); fetch("ip.json").then(r=>r.json()).then(j=>{C=j; draw(cur);}).catch(()=>{$("#ipBody").innerHTML='<p class="src" style="padding:20px 0">This page could not be loaded.</p>';}); }
+    else draw(cur);
+    window.scrollTo(0,0); }
+  return { go };
+})();
 
 
 // ===== Connections: political families and who appointed whom =====
@@ -1682,7 +1855,7 @@ const SEARCH=(()=>{
     ["Court procedures","#courts/procedures","civil criminal appeal trial bankruptcy steps"],["Court terms","#courts/terms","glossary definitions legal"],["Court jargon","#courts/jargon","latin legal words"],["Court forms","#courts/forms","pro se forms"],
     ["Contracting: how it works","#contracting","government contracts procurement bidding"],["Getting started in contracting","#contracting/start","sam gov naics register small business"],
     ["Small business contracting","#contracting/small","8a 8 a hubzone wosb set aside"],["Construction contracting","#contracting/construction","bonds davis bacon"],["Contracting terms","#contracting/terms","glossary"],
-    ["Immigration process","#immigration","green card visa citizenship naturalization"],["Immigration forms","#immigration/forms","uscis fees"],["Citizenship test guide","#immigration/test","civics test 128 questions practice quiz"],
+    ["Immigration process","#immigration","green card visa citizenship naturalization"],["USPTO: patents, trademarks, copyrights","#uspto","intellectual property ip patent office copyright office invention brand"],["How to get a patent","#uspto/patents","invention provisional utility design plant patent fees"],["How to register a trademark","#uspto/trademarks","brand logo name trademark center fees class"],["How to register a copyright","#uspto/copyrights","copyright office eco registration copyright claims board"],["Patent, trademark and copyright forms","#uspto/forms","pto/sb/16 ads declaration teas form tx va pa"],["Patent, trademark and copyright costs","#uspto/costs","fees how much cost micro entity small entity"],["Immigration forms","#immigration/forms","uscis fees"],["Citizenship test guide","#immigration/test","civics test 128 questions practice quiz"],
     ["Budget: how it works","#budget","appropriations spending deficit"],["Where the money goes","#budget/money","spending receipts outlays"],["National debt","#budget/debt","debt limit ceiling"],["Budget this year","#budget/now","shutdown continuing resolution"],["Budget terms","#budget/terms","glossary"],
     ["Elections: how they work","#elections","voting primaries"],["Electoral College","#elections/college","electors 2024 map"],["2026 election results","#elections/2026","midterms results senate house"],["Election calendar","#elections/calendar","dates"],["How to vote","#elections/vote","register vote"],
     ["State and local government","#states","states counties cities"],["Local governments","#states/local","counties townships school districts special districts"],["States A–Z","#states/states","states capitals"],
@@ -1975,11 +2148,12 @@ function agencyList(){
 const CHK={people:["2026-11-07","Members of Congress, presidents and officials; federal judges from the FJC as of Oct 23, 2026"],offices:["2026-11-07","Offices and their members"],
   agencies:["2026-11-08","Agency heads and leader lists"],allag:["2026-11-21","Current leaders (other fields from the 2024 Plum Book and 2025 Government Manual)"],
   military:["2026-11-15","Military leaders and data"],courts:["2026-11-15","Courts"],contracting:["2026-11-19","Contracting rules and numbers"],
-  immigration:["2026-11-19","Immigration rules, fees and test"],next:["2026-11-19","Election results"],reps:["2026-11-03","Members' contact details (House Clerk and Senate lists)"],
+  immigration:["2026-11-19","Immigration rules, fees and test"],uspto:["2026-12-05","Patent, trademark and copyright rules, fees and wait times"],next:["2026-11-19","Election results"],reps:["2026-11-03","Members' contact details (House Clerk and Senate lists)"],
   laws:["2026-11-07","Laws and votes"],references:["2026-11-19","Reference list"],careers:["2026-11-21","Career paths and stories; today's leaders from official biographies"],states:["2026-11-20","State facts and Census local-government counts"],elections:["2026-11-20","Election rules, 2024 Electoral College (National Archives), 2025-26 FEC limits"],budget:["2026-11-20","Budget figures (CBO FY2026 review, GAO debt audit) and FY2027 funding status"],connections:["2026-11-20","Family ties (Biographical Directory, 1774–2005, plus later data) and appointments"],judicial:["2026-11-19","Judicial nominations"]};
 // Freshness: anything not checked in MAXAGE days (or past a known change date) is flagged.
 const MAXAGE={judicial:30,next:30}, DUE={
   budget:["2026-12-12","federal funding runs out Dec 11, 2026"],
+  uspto:["2026-12-12","USPTO fee-setting authority runs out Dec 11, 2026; copyright fees change Jan 5, 2027"],
   next:["2026-12-13","Louisiana runoffs Dec 12, 2026"],
   people:["2027-01-04","the new Congress starts Jan 3, 2027"], offices:["2027-01-04","the new Congress starts Jan 3, 2027"],
   reps:["2027-01-04","the new Congress starts Jan 3, 2027"], states:["2027-01-04","the new Congress starts Jan 3, 2027"],
@@ -1991,7 +2165,7 @@ function fresh(k){ const c=CHK[k]; if(!c) return null; const age=daysSince(c[0])
   return {age,st:"ok",why:due?`Next recheck due ${fmtDate(due[0])} (${due[1]}).`:""}; }
 function freshFlag(k){ const f=fresh(k); return f&&f.st!=="ok"?` <span class="fresh-flag">⚠ ${esc(f.why)}</span>`:""; }
 function chkKey(h){
-  if(/^(military|courts|contracting|immigration|references|connections|careers|budget|elections|states)/.test(h)) return h.split("/")[0];
+  if(/^(military|courts|contracting|immigration|uspto|references|connections|careers|budget|elections|states)/.test(h)) return h.split("/")[0];
   if(/^reps/.test(h)) return "reps"; if(h==="next") return "next"; if(h==="allag") return "allag";
   if(/^p-/.test(h)) return "people"; if(/^l-|^laws/.test(h)) return "laws";
   if(/^o-(judicial|appeals|districts)$/.test(h)) return "judicial";
