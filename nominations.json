@@ -1,7 +1,7 @@
 {
- "asof": "2026-11-19",
+ "asof": "2026-12-13",
  "source": "https://www.judiciary.senate.gov/nominations/judicial",
- "note": "The Senate is in its lame-duck session. Nominations still pending when this Senate ends are returned to the President under Senate Rule XXXI and must be sent again to the new Senate, which meets January 3, 2027. Judiciary Committee votes on the two Oklahoma nominees were postponed again on November 17.",
+ "note": "The Senate is in its lame-duck session. Nominations still pending when this Senate ends are returned to the President under Senate Rule XXXI and must be sent again to the new Senate, which meets January 3, 2027. On December 8 the Judiciary Committee sent 11 judicial nominees to the full Senate, each by a 12-10 vote. Cloture on James Cody Hiland (Eighth Circuit) was filed December 9; Senate votes resume December 14. Calendar numbers for the December 8 group weren't yet shown.",
  "nominees": [
   {
    "name": "Daniel Desmond Domenico",
@@ -50,89 +50,107 @@
    "court": "U.S. District Judge, Western District of Missouri",
    "office": "dc-westerndistrictofmissouri",
    "received": "2026-09-14",
-   "stage": "floor",
-   "stageDate": "2026-11-17",
-   "calendar": "979"
+   "stage": "confirmed",
+   "stageDate": "2026-12-02",
+   "calendar": null,
+   "vote": "52-45",
+   "rv": "284"
   },
   {
    "name": "Robert E. Long, Jr.",
    "court": "U.S. District Judge, Middle District of Florida",
    "office": "dc-middledistrictofflorida",
    "received": "2026-09-14",
-   "stage": "floor",
-   "stageDate": "2026-11-17",
-   "calendar": "977"
+   "stage": "confirmed",
+   "stageDate": "2026-12-01",
+   "calendar": null,
+   "vote": "52-46",
+   "rv": "282"
   },
   {
    "name": "Peter M. Mansfield",
    "court": "U.S. District Judge, Eastern District of Louisiana",
    "office": "dc-easterndistrictoflouisiana",
    "received": "2026-09-14",
-   "stage": "floor",
-   "stageDate": "2026-11-17",
-   "calendar": "978"
+   "stage": "confirmed",
+   "stageDate": "2026-12-02",
+   "calendar": null,
+   "vote": "56-43",
+   "rv": "283"
   },
   {
    "name": "Trevor Scott Pemberton",
    "court": "U.S. District Judge, Northern District of Oklahoma",
    "office": "dc-northerndistrictofoklahoma",
    "received": "2026-09-14",
-   "stage": "hearing",
-   "stageDate": "2026-09-16",
-   "calendar": null
+   "stage": "confirmed",
+   "stageDate": "2026-12-08",
+   "calendar": null,
+   "vote": "53-43",
+   "rv": "296"
   },
   {
    "name": "Daniel Lewis Ballou",
    "court": "U.S. District Judge, Eastern District of Kentucky",
    "office": "dc-easterndistrictofkentucky",
    "received": "2026-09-14",
-   "stage": "cloture",
-   "stageDate": "2026-11-11",
-   "calendar": null
+   "stage": "confirmed",
+   "stageDate": "2026-12-01",
+   "calendar": null,
+   "vote": "53-46",
+   "rv": "281"
   },
   {
    "name": "Kyle Frederick Reardon",
    "court": "U.S. District Judge, District of Alaska",
    "office": "dc-districtofalaska",
    "received": "2026-09-14",
-   "stage": "cloture",
-   "stageDate": "2026-11-11",
-   "calendar": null
+   "stage": "confirmed",
+   "stageDate": "2026-11-30",
+   "calendar": null,
+   "vote": "59-36",
+   "rv": "280"
   },
   {
    "name": "Courtney Leigh Coker",
    "court": "U.S. District Judge, Northern District of Texas",
    "office": "dc-northerndistrictoftexas",
    "received": "2026-09-14",
-   "stage": "cloture",
-   "stageDate": "2026-11-11",
-   "calendar": null
+   "stage": "confirmed",
+   "stageDate": "2026-11-20",
+   "calendar": null,
+   "vote": "49-41",
+   "rv": "274"
   },
   {
    "name": "Richard Wesley Bennett",
    "court": "U.S. District Judge, Southern District of Texas",
    "office": "dc-southerndistrictoftexas",
    "received": "2026-09-14",
-   "stage": "cloture",
-   "stageDate": "2026-11-11",
-   "calendar": null
+   "stage": "confirmed",
+   "stageDate": "2026-11-20",
+   "calendar": null,
+   "vote": "49-43",
+   "rv": "272"
   },
   {
    "name": "Zachary Paul West",
    "court": "U.S. District Judge, Eastern District of Oklahoma",
    "office": "dc-easterndistrictofoklahoma",
    "received": "2026-09-14",
-   "stage": "hearing",
-   "stageDate": "2026-09-16",
-   "calendar": null
+   "stage": "confirmed",
+   "stageDate": "2026-12-10",
+   "calendar": null,
+   "vote": "51-46",
+   "rv": "301"
   },
   {
    "name": "Samuel D. Adkisson",
    "court": "U.S. District Judge, Eastern District of Tennessee",
    "office": "dc-easterndistrictoftennessee",
    "received": "2026-09-14",
-   "stage": "hearing",
-   "stageDate": "2026-11-10",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -140,8 +158,8 @@
    "court": "U.S. District Judge, Eastern District of Louisiana",
    "office": "dc-easterndistrictoflouisiana",
    "received": "2026-09-14",
-   "stage": "hearing",
-   "stageDate": "2026-11-10",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -149,8 +167,8 @@
    "court": "U.S. District Judge, District of North Dakota",
    "office": "dc-districtofnorthdakota",
    "received": "2026-09-14",
-   "stage": "hearing",
-   "stageDate": "2026-11-10",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -158,8 +176,8 @@
    "court": "U.S. Circuit Judge, Fifth Circuit",
    "office": "ca-fifth",
    "received": "2026-11-09",
-   "stage": "hearing",
-   "stageDate": "2026-11-10",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -167,8 +185,8 @@
    "court": "U.S. Circuit Judge, Eighth Circuit",
    "office": "ca-eighth",
    "received": "2026-11-10",
-   "stage": "referred",
-   "stageDate": "2026-11-10",
+   "stage": "cloture",
+   "stageDate": "2026-12-09",
    "calendar": null
   },
   {
@@ -176,8 +194,8 @@
    "court": "U.S. District Judge, Middle District of North Carolina",
    "office": "dc-middledistrictofnorthcarolina",
    "received": "2026-11-09",
-   "stage": "referred",
-   "stageDate": "2026-11-09",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -185,8 +203,8 @@
    "court": "U.S. District Judge, Eastern District of North Carolina",
    "office": "dc-easterndistrictofnorthcarolina",
    "received": "2026-11-09",
-   "stage": "referred",
-   "stageDate": "2026-11-09",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -194,8 +212,8 @@
    "court": "U.S. District Judge, Northern District of Indiana",
    "office": "dc-northerndistrictofindiana",
    "received": "2026-11-09",
-   "stage": "referred",
-   "stageDate": "2026-11-09",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -203,8 +221,8 @@
    "court": "U.S. District Judge, District of Nebraska",
    "office": "dc-districtofnebraska",
    "received": "2026-11-09",
-   "stage": "referred",
-   "stageDate": "2026-11-09",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -212,8 +230,8 @@
    "court": "U.S. District Judge, Western District of Texas",
    "office": "dc-westerndistrictoftexas",
    "received": "2026-11-16",
-   "stage": "referred",
-   "stageDate": "2026-11-16",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -221,8 +239,8 @@
    "court": "U.S. District Judge, District of South Carolina",
    "office": "dc-districtofsouthcarolina",
    "received": "2026-11-16",
-   "stage": "referred",
-   "stageDate": "2026-11-16",
+   "stage": "floor",
+   "stageDate": "2026-12-08",
    "calendar": null
   },
   {
@@ -230,14 +248,32 @@
    "court": "U.S. District Judge, Northern District of Texas",
    "office": "dc-northerndistrictoftexas",
    "received": "2026-11-16",
+   "stage": "withdrawn",
+   "stageDate": "2026-11-30",
+   "calendar": null
+  },
+  {
+   "name": "James R. O'Neill",
+   "court": "U.S. District Judge, Middle District of North Carolina",
+   "office": "dc-middledistrictofnorthcarolina",
+   "received": "2026-11-30",
    "stage": "referred",
-   "stageDate": "2026-11-16",
+   "stageDate": "2026-11-30",
+   "calendar": null
+  },
+  {
+   "name": "Stephen P. Fahey",
+   "court": "U.S. District Judge, Northern District of Texas",
+   "office": "dc-northerndistrictoftexas",
+   "received": "2026-11-30",
+   "stage": "referred",
+   "stageDate": "2026-11-30",
    "calendar": null
   }
  ],
  "notesrc": [
-  "Bloomberg Law, Nov. 17, 2026: committee again postponed the Oklahoma nominees",
-  "https://news.bloomberglaw.com/us-law-week/republican-tensions-again-delay-judicial-nominees-in-senate"
+  "U.S. Senate Daily Press, Dec. 10, 2026: cloture filed on Hiland",
+  "https://www.dailypress.senate.gov/thursday-december-10-2026/"
  ],
  "source2": "https://www.judiciary.senate.gov/nominations/confirmed?PageNum_rs=1"
 }

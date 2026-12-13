@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05",
+ "asof": "2026-12-13",
  "sworn": "2027-01-03",
  "note": "These are projected results from news decision desks (the Associated Press), not official. States are still counting and certifying. Each state's certified result and the House Clerk's official list of members-elect will replace them.",
  "senate": {
@@ -259,11 +259,11 @@
  },
  "house": {
   "D": 260,
-  "R": 173,
-  "unc": 2,
-  "asofh": "2026-12-04",
+  "R": 175,
+  "unc": 0,
+  "asofh": "2026-12-12",
   "before": "218 Republicans, 214 Democrats, 1 independent, 2 vacant",
-  "runoff": "Louisiana's 5th (Patricia Moore, D, vs. Gabe Firment, R) and 6th (Chauna Banks, D, vs. Blake Miguez, R) districts go to runoffs on Dec. 12, 2026. Minnesota's 1st: the AP called it for Democrat Jake Johnson on Dec. 3 after a recount confirmed his lead over Rep. Brad Finstad (R); certification expected Dec. 8.",
+  "runoff": "All 435 races are decided. Louisiana's Dec. 12, 2026 runoffs went to Republicans: Gabe Firment beat Pat Moore (D) in the 5th District, and Blake Miguez beat Chauna Banks (D) in the 6th, a seat now flipped from Democratic Rep. Cleo Fields. Minnesota's 1st went to Democrat Jake Johnson after a recount (AP call Dec. 3).",
   "need": 218
  },
  "src": [
@@ -302,6 +302,14 @@
   [
    "Ohio: Husted's appointment ends Dec. 15 under state law; no swearing-in date announced for Brown (Ohio Capital Journal, Nov. 13, 2026; news)",
    "https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/"
+  ],
+  [
+   "Louisiana runoffs: Firment (5th) and Miguez (6th) win; new House will be 260 D, 175 R (Roll Call, Dec. 12, 2026; news, AP calls)",
+   "http://www.rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+  ],
+  [
+   "State Sen. Blake Miguez wins 6th Congressional District runoff (WWNO, Dec. 12, 2026; news)",
+   "https://www.wwno.org/2026-12-12/state-sen-blake-miguez-wins-6th-congressional-district-runoff"
   ]
  ]
 }
